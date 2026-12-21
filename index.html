@@ -1628,6 +1628,99 @@
         <div class="toc-q">
           <a href="#q-297">297. What are Swagger/OpenAPI, and how do you document an Express API with them?</a>
         </div>
+        <div class="toc-part">
+          <span class="toc-part-link">Part 15 — Coding Practice (JavaScript Programs)</span>
+        </div>
+        <div class="toc-q">
+          <a href="#q-298">298. How do you find the maximum number of words in a sentence from an array of sentences?</a>
+        </div>
+        <div class="toc-q">
+          <a href="#q-299">299. How do you find the missing number in an array of 1 to n?</a>
+        </div>
+        <div class="toc-q">
+          <a href="#q-300">300. How do you find the second largest element in an array in one pass?</a>
+        </div>
+        <div class="toc-q">
+          <a href="#q-301">301. How do you find the first duplicate element in an array?</a>
+        </div>
+        <div class="toc-q">
+          <a href="#q-302">302. How do you compare the sum of array elements with the sum of their digits?</a>
+        </div>
+        <div class="toc-q">
+          <a href="#q-303">303. How do you check whether two strings are anagrams?</a>
+        </div>
+        <div class="toc-q">
+          <a href="#q-304">304. How do you find the first non-repeating character in a string?</a>
+        </div>
+        <div class="toc-q">
+          <a href="#q-305">305. How do you find the element that occurs most frequently in an array?</a>
+        </div>
+        <div class="toc-q">
+          <a href="#q-306">306. How do you group anagrams together?</a>
+        </div>
+        <div class="toc-q">
+          <a href="#q-307">307. Two Sum: how do you find two numbers whose sum equals a target?</a>
+        </div>
+        <div class="toc-q">
+          <a href="#q-308">308. How do you find all pairs in an array with a given sum (including duplicates)?</a>
+        </div>
+        <div class="toc-q">
+          <a href="#q-309">309. How do you print all unique pairs (a, b) with a + b = target and a &lt; b?</a>
+        </div>
+        <div class="toc-q">
+          <a href="#q-310">310. How do you check whether a pair with a given difference exists?</a>
+        </div>
+        <div class="toc-q">
+          <a href="#q-311">311. Three Sum: how do you find all unique triplets that sum to zero?</a>
+        </div>
+        <div class="toc-q">
+          <a href="#q-312">312. How do you find all Pythagorean triplets in an array?</a>
+        </div>
+        <div class="toc-q">
+          <a href="#q-313">313. How do you move all zeros to the end of an array in place?</a>
+        </div>
+        <div class="toc-q">
+          <a href="#q-314">314. How do you rotate an array to the right by k positions?</a>
+        </div>
+        <div class="toc-q">
+          <a href="#q-315">315. How do you merge two sorted arrays?</a>
+        </div>
+        <div class="toc-q">
+          <a href="#q-316">316. How do you rearrange a sorted array as max, min, 2nd max, 2nd min, ...?</a>
+        </div>
+        <div class="toc-q">
+          <a href="#q-317">317. How do you find the index of a target in a sorted array, or where it should be inserted?</a>
+        </div>
+        <div class="toc-q">
+          <a href="#q-318">318. How do you transform an array using each element's neighbours?</a>
+        </div>
+        <div class="toc-q">
+          <a href="#q-319">319. How do you compute a sliding-window sum divided by the current element?</a>
+        </div>
+        <div class="toc-q">
+          <a href="#q-320">320. How do you find the longest substring without repeating characters?</a>
+        </div>
+        <div class="toc-q">
+          <a href="#q-321">321. How do you find the maximum subarray sum (Kadane's algorithm)?</a>
+        </div>
+        <div class="toc-q">
+          <a href="#q-322">322. How do you check whether one string can become another by left rotations?</a>
+        </div>
+        <div class="toc-q">
+          <a href="#q-323">323. How do you check whether brackets are balanced (Valid Parentheses)?</a>
+        </div>
+        <div class="toc-q">
+          <a href="#q-324">324. How do you flatten a nested array?</a>
+        </div>
+        <div class="toc-q">
+          <a href="#q-325">325. How do you implement a deep clone function?</a>
+        </div>
+        <div class="toc-q">
+          <a href="#q-326">326. How do you implement a deepEqual function?</a>
+        </div>
+        <div class="toc-q">
+          <a href="#q-327">327. How do you implement deepFreeze (and what does Object.freeze not do)?</a>
+        </div>
       </div>
     </div>
     <button id="toc-toggle" title="Table of Contents">☰</button>
@@ -67643,6 +67736,1769 @@ const generated = swaggerJSDoc({
       💡 <strong>Interview tip:</strong> Explain the value, not just the tool: the spec is a contract that lets React and Express teams work in parallel, produces typed clients and mocks, and catches breaking changes early. That is exactly the "contract-driven integration between the Express services and React front end" line on your resume, so be ready with a concrete example of using it.
     </blockquote>
 
+    <hr />
+
+    <h1 id="heading-298">Part 15 — Coding Practice (JavaScript Programs)</h1>
+    <p>
+      Frequently asked JavaScript programming questions, arranged in a suggested <strong>study order</strong>: each group introduces a pattern that the next group reuses (hash map, then Two Sum, then two pointers, then sliding window). Every answer gives the problem, the approach, tested code, edge cases, and complexity.
+    </p>
+    <table>
+      <thead>
+        <tr><th>Group</th><th>Pattern</th><th>Questions</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>1</td><td>Warm-up: loops and counting</td><td>Q298–Q302</td></tr>
+        <tr><td>2</td><td>Hash Map / Set frequency</td><td>Q303–Q306</td></tr>
+        <tr><td>3</td><td>Two Sum family (Map, Set, two pointers)</td><td>Q307–Q312</td></tr>
+        <tr><td>4</td><td>Array manipulation and in-place work</td><td>Q313–Q317</td></tr>
+        <tr><td>5</td><td>Sliding window and DP</td><td>Q318–Q321</td></tr>
+        <tr><td>6</td><td>Strings and stack</td><td>Q322–Q323</td></tr>
+        <tr><td>7</td><td>Recursion and object utilities</td><td>Q324–Q327</td></tr>
+      </tbody>
+    </table>
+
+    <h2 id="q-298">298. How do you find the maximum number of words in a sentence from an array of sentences?</h2>
+    <h3>298.1 Problem</h3>
+    <p>Given an array of sentences, return the word count of the longest one (by words, not characters).</p>
+    <pre class="language-none"><code class="language-none">Input:  ["alice and bob love leetcode", "i think so too", "this is great thanks very much"]
+Output: 6</code></pre>
+    <h3>298.2 Approach</h3>
+    <ul>
+      <li>Count the words in each sentence and keep a running maximum.</li>
+      <li>Normalise first: <code>trim()</code> and split on <code>/\s+/</code>. Splitting on a single space <code>" "</code> gives empty strings for leading, trailing, or double spaces.</li>
+      <li><code>"".split(/\s+/)</code> returns <code>[""]</code> (length 1), so guard the empty-string case explicitly.</li>
+    </ul>
+    <h3>298.3 Solution</h3>
+    <pre class="language-js"><code class="language-js">const maxWords = (sentences) =&gt; {
+  let max = 0;
+  for (const sentence of sentences) {
+    const trimmed = sentence.trim();
+    const count = trimmed === "" ? 0 : trimmed.split(/\s+/).length;
+    max = Math.max(max, count);
+  }
+  return max;
+};
+
+const sentences = ["alice and bob love leetcode ", "i think so too", "this is great thanks very much"];
+console.log(maxWords(sentences)); // 6
+console.log(maxWords(["alice and bob love leetcode "])); // 5
+console.log(maxWords([" "])); // 0
+console.log(maxWords([])); // 0</code></pre>
+    <h3>298.4 Edge cases and follow-ups</h3>
+    <ul>
+      <li>A sentence with a trailing space, like <code>"alice and bob love leetcode "</code>, reports 6 words with <code>split(" ")</code> instead of 5. This is the classic bug here.</li>
+      <li>Avoid <code>Math.max(...sentences.map(...))</code> on very large arrays: spreading too many arguments can throw a <code>RangeError</code>. A loop or <code>reduce</code> is safe.</li>
+      <li>No-allocation variant: count the transitions from space to non-space while scanning characters (O(1) extra space).</li>
+    </ul>
+    <h3>Summary Table</h3>
+    <table>
+      <thead>
+        <tr><th>Approach</th><th>Time</th><th>Space</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>trim + split(/\s+/) per sentence</td><td>O(total characters)</td><td>O(words in the longest sentence)</td></tr>
+        <tr><td>Manual character scan</td><td>O(total characters)</td><td>O(1)</td></tr>
+      </tbody>
+    </table>
+    <blockquote>
+      💡 <strong>Interview tip:</strong> State the normalisation problem out loud before coding: 'split on a single space breaks with extra whitespace, so I'll trim and split on a whitespace regex.' That one sentence shows you think about input shape, not just the happy path.
+    </blockquote>
+    <hr />
+
+    <h2 id="q-299">299. How do you find the missing number in an array of 1 to n?</h2>
+    <h3>299.1 Problem</h3>
+    <p>Numbers from 1 to n are given with exactly one missing. Return the missing number.</p>
+    <pre class="language-none"><code class="language-none">Input:  [1, 2, 3, 5, 6]
+Output: 4</code></pre>
+    <h3>299.2 Approach</h3>
+    <ul>
+      <li>The array has <code>n - 1</code> elements, so <code>n = arr.length + 1</code>.</li>
+      <li>Expected sum of 1..n is <code>n * (n + 1) / 2</code>. The missing number is <code>expected - actualSum</code>.</li>
+      <li>Alternative: XOR every number from 1..n with every array element; pairs cancel and the missing number remains.</li>
+    </ul>
+    <h3>299.3 Solution</h3>
+    <p>Sum formula (the answer interviewers expect first):</p>
+    <pre class="language-js"><code class="language-js">const findMissingNumber = (arr) =&gt; {
+  const n = arr.length + 1;
+  const expected = (n * (n + 1)) / 2;
+  const actual = arr.reduce((acc, curr) =&gt; acc + curr, 0);
+  return expected - actual;
+};
+console.log(findMissingNumber([1, 2, 3, 5, 6])); // 4
+console.log(findMissingNumber([2, 3, 4])); // 1
+console.log(findMissingNumber([1, 2, 3])); // 4
+console.log(findMissingNumber([])); // 1</code></pre>
+    <p>XOR variant (no large intermediate sums):</p>
+    <pre class="language-js"><code class="language-js">const findMissingXor = (arr) =&gt; {
+  let xor = 0;
+  for (let i = 1; i &lt;= arr.length + 1; i++) xor ^= i;
+  for (const num of arr) xor ^= num;
+  return xor;
+};
+console.log(findMissingXor([1, 2, 3, 5, 6])); // 4</code></pre>
+    <h3>299.4 Edge cases and follow-ups</h3>
+    <ul>
+      <li><code>Math.abs</code> is not needed: for valid input <code>expected &gt;= actual</code>, so the difference is never negative.</li>
+      <li>In JavaScript, integers are exact up to <code>Number.MAX_SAFE_INTEGER</code> (2^53 - 1). In languages with fixed-width ints the sum can overflow, which is why XOR is the safer pattern there.</li>
+      <li>Follow-up: two missing numbers. Use the sum and the sum of squares, or partition by a bit of the XOR.</li>
+    </ul>
+    <h3>Summary Table</h3>
+    <table>
+      <thead>
+        <tr><th>Approach</th><th>Time</th><th>Space</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Sum formula</td><td>O(n)</td><td>O(1)</td></tr>
+        <tr><td>XOR</td><td>O(n)</td><td>O(1)</td></tr>
+        <tr><td>Set / boolean array</td><td>O(n)</td><td>O(n)</td></tr>
+      </tbody>
+    </table>
+    <blockquote>
+      💡 <strong>Interview tip:</strong> Give the sum formula, then mention XOR as the overflow-safe alternative. Interviewers often ask 'what if there are two missing numbers?' next, so have the sum plus sum-of-squares idea ready.
+    </blockquote>
+    <hr />
+
+    <h2 id="q-300">300. How do you find the second largest element in an array in one pass?</h2>
+    <h3>300.1 Problem</h3>
+    <p>Return the second largest distinct value in an array without sorting.</p>
+    <pre class="language-none"><code class="language-none">Input:  [10, 5, 20, 8, 15]
+Output: 15</code></pre>
+    <h3>300.2 Approach</h3>
+    <ul>
+      <li>Track two variables, <code>largest</code> and <code>second</code>, both starting at <code>-Infinity</code>.</li>
+      <li>If <code>num &gt; largest</code>: the old largest becomes <code>second</code>, and <code>num</code> becomes the new largest.</li>
+      <li>Else if <code>num &lt; largest &amp;&amp; num &gt; second</code>: update <code>second</code>. The <code>num &lt; largest</code> check skips duplicates of the maximum.</li>
+      <li>Return <code>null</code> when no second distinct value exists (all equal, or fewer than 2 elements).</li>
+    </ul>
+    <h3>300.3 Solution</h3>
+    <pre class="language-js"><code class="language-js">const findSecondLargest = (arr) =&gt; {
+  let largest = -Infinity;
+  let second = -Infinity;
+  for (const num of arr) {
+    if (num &gt; largest) {
+      second = largest;
+      largest = num;
+    } else if (num &lt; largest &amp;&amp; num &gt; second) {
+      second = num;
+    }
+  }
+  return second === -Infinity ? null : second;
+};
+
+console.log(findSecondLargest([10, 5, 20, 8, 15])); // 15
+console.log(findSecondLargest([5, 5, 5])); // null
+console.log(findSecondLargest([20, 20, 10])); // 10
+console.log(findSecondLargest([-3, -1, -2])); // -2
+console.log(findSecondLargest([7])); // null</code></pre>
+    <h3>300.4 Edge cases and follow-ups</h3>
+    <ul>
+      <li>Sorting works (<code>[...new Set(arr)].sort((a, b) =&gt; b - a)[1]</code>) but costs O(n log n) and allocates. The single pass is the point of the question.</li>
+      <li>Starting with <code>-Infinity</code> instead of <code>arr[0]</code> handles negative numbers and empty arrays without special cases.</li>
+      <li>Generalising to the k-th largest: a min-heap of size k (O(n log k)) or quickselect (O(n) average).</li>
+    </ul>
+    <h3>Summary Table</h3>
+    <table>
+      <thead>
+        <tr><th>Approach</th><th>Time</th><th>Space</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Two variables, one pass</td><td>O(n)</td><td>O(1)</td></tr>
+        <tr><td>Sort + dedupe</td><td>O(n log n)</td><td>O(n)</td></tr>
+        <tr><td>k-th largest via min-heap</td><td>O(n log k)</td><td>O(k)</td></tr>
+      </tbody>
+    </table>
+    <blockquote>
+      💡 <strong>Interview tip:</strong> Mention the duplicate case unprompted ([20, 20, 10] should give 10, not 20). It is the trap in this problem, and spotting it before the interviewer does is a strong signal.
+    </blockquote>
+    <hr />
+
+    <h2 id="q-301">301. How do you find the first duplicate element in an array?</h2>
+    <h3>301.1 Problem</h3>
+    <p>Return the first duplicate number in an array, or <code>null</code> if there is none.</p>
+    <pre class="language-none"><code class="language-none">Input 1: [1, 2, 3, 4, 5, 3]              -&gt; 3
+Input 2: [10, 7, 5, 2, 8, 4, 1, 9, 3, 6] -&gt; null</code></pre>
+    <h3>301.2 Approach</h3>
+    <ul>
+      <li>Scan left to right with a <code>Set</code> of values seen so far.</li>
+      <li>If the current value is already in the Set, it is the first element whose second occurrence appears, so return it immediately.</li>
+      <li>Clarify the definition: 'first duplicate' here means the earliest second occurrence.</li>
+    </ul>
+    <h3>301.3 Solution</h3>
+    <pre class="language-js"><code class="language-js">const findFirstDuplicate = (arr) =&gt; {
+  const seen = new Set();
+  for (const num of arr) {
+    if (seen.has(num)) return num;
+    seen.add(num);
+  }
+  return null;
+};
+
+console.log(findFirstDuplicate([1, 2, 3, 4, 5, 3])); // 3
+console.log(findFirstDuplicate([10, 7, 5, 2, 8, 4, 1, 9, 3, 6])); // null
+console.log(findFirstDuplicate([2, 1, 3, 5, 3, 2])); // 3</code></pre>
+    <h3>301.4 Edge cases and follow-ups</h3>
+    <ul>
+      <li>Ambiguity worth raising: in <code>[2, 1, 3, 5, 3, 2]</code> the earliest second occurrence is <code>3</code> (index 4), but the value whose first occurrence is earliest is <code>2</code>. Ask which one the interviewer means.</li>
+      <li>If values are guaranteed to be in <code>1..n</code>, you can use O(1) extra space by negating <code>arr[Math.abs(num) - 1]</code> as a visited marker, at the cost of mutating the input.</li>
+      <li>Brute force with nested loops is O(n^2) time and O(1) space; mention it only as the baseline you are improving.</li>
+    </ul>
+    <h3>Summary Table</h3>
+    <table>
+      <thead>
+        <tr><th>Approach</th><th>Time</th><th>Space</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Set while scanning</td><td>O(n)</td><td>O(n)</td></tr>
+        <tr><td>Nested loops</td><td>O(n^2)</td><td>O(1)</td></tr>
+        <tr><td>Index-marking (values in 1..n)</td><td>O(n)</td><td>O(1), mutates input</td></tr>
+      </tbody>
+    </table>
+    <blockquote>
+      💡 <strong>Interview tip:</strong> Asking 'what does first mean: earliest second occurrence, or earliest first occurrence?' costs ten seconds and shows you read requirements carefully. Then pick the Set solution and state the O(n) time / O(n) space trade-off.
+    </blockquote>
+    <hr />
+
+    <h2 id="q-302">302. How do you compare the sum of array elements with the sum of their digits?</h2>
+    <h3>302.1 Problem</h3>
+    <p>Given an array of positive integers, compute the element sum and the digit sum (sum of every digit of every number). Return <code>|elementSum - digitSum|</code>.</p>
+    <pre class="language-none"><code class="language-none">Input:  [1, 15, 6, 3]
+Output: 9      (element sum 25, digit sum 1 + (1+5) + 6 + 3 = 16)</code></pre>
+    <h3>302.2 Approach</h3>
+    <ul>
+      <li>Write one helper to sum an array and one to get the digit sum of a single number.</li>
+      <li>Digit extraction: <code>num % 10</code> gives the last digit, <code>Math.floor(num / 10)</code> removes it. Repeat until the number is 0.</li>
+      <li>Single-digit numbers need no special case: the loop handles them naturally.</li>
+    </ul>
+    <h3>302.3 Solution</h3>
+    <pre class="language-js"><code class="language-js">const sum = (arr) =&gt; arr.reduce((acc, curr) =&gt; acc + curr, 0);
+
+const digitSumOf = (num) =&gt; {
+  let total = 0;
+  while (num &gt; 0) {
+    total += num % 10;
+    num = Math.floor(num / 10);
+  }
+  return total;
+};
+
+const diffElementAndDigitSum = (nums) =&gt; {
+  const elementSum = sum(nums);
+  const digitSum = sum(nums.map(digitSumOf));
+  return Math.abs(elementSum - digitSum);
+};
+
+console.log(diffElementAndDigitSum([1, 15, 6, 3])); // 9
+console.log(diffElementAndDigitSum([1, 2, 3, 4])); // 0
+console.log(diffElementAndDigitSum([10, 100])); // 108</code></pre>
+    <h3>302.4 Edge cases and follow-ups</h3>
+    <ul>
+      <li>For positive integers the digit sum of a number never exceeds the number itself, so <code>elementSum - digitSum</code> is already non-negative; <code>Math.abs</code> just follows the spec.</li>
+      <li>String shortcut: <code>[...String(num)].reduce((s, d) =&gt; s + Number(d), 0)</code>. Shorter, but allocates; the arithmetic loop is the one interviewers like to see.</li>
+      <li>The difference is always a multiple of 9 (a number minus its digit sum is divisible by 9). A neat property to mention.</li>
+    </ul>
+    <h3>Summary Table</h3>
+    <table>
+      <thead>
+        <tr><th>Step</th><th>Technique</th><th>Cost</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Element sum</td><td><code>reduce</code></td><td>O(n)</td></tr>
+        <tr><td>Digit sum per number</td><td><code>% 10</code> and <code>Math.floor(/ 10)</code></td><td>O(digits)</td></tr>
+        <tr><td>Total</td><td></td><td>O(n * d), O(1) extra space</td></tr>
+      </tbody>
+    </table>
+    <blockquote>
+      💡 <strong>Interview tip:</strong> Decompose into small named helpers (<code>sum</code>, <code>digitSumOf</code>) instead of one big loop. It reads cleanly on a whiteboard and each piece can be tested on its own.
+    </blockquote>
+    <hr />
+
+    <h2 id="q-303">303. How do you check whether two strings are anagrams?</h2>
+    <h3>303.1 Problem</h3>
+    <p>Check whether two strings contain the same characters with the same frequencies.</p>
+    <pre class="language-none"><code class="language-none">Input:  "listen", "silent"
+Output: true</code></pre>
+    <h3>303.2 Approach</h3>
+    <ul>
+      <li>Different lengths cannot be anagrams, so return <code>false</code> immediately.</li>
+      <li>Count characters of the first string in a <code>Map</code>.</li>
+      <li>Walk the second string and decrement. If a character is missing or its count is already 0, return <code>false</code>.</li>
+      <li>With equal lengths, if every character of <code>b</code> was consumed from <code>a</code>, all counts end at 0.</li>
+    </ul>
+    <h3>303.3 Solution</h3>
+    <pre class="language-js"><code class="language-js">const isAnagram = (a, b) =&gt; {
+  if (a.length !== b.length) return false;
+  const freq = new Map();
+  for (const ch of a) freq.set(ch, (freq.get(ch) || 0) + 1);
+  for (const ch of b) {
+    if (!freq.get(ch)) return false; // missing, or already used up
+    freq.set(ch, freq.get(ch) - 1);
+  }
+  return true;
+};
+
+console.log(isAnagram("listen", "silent")); // true
+console.log(isAnagram("rat", "car")); // false
+console.log(isAnagram("aab", "abb")); // false
+console.log(isAnagram("", "")); // true</code></pre>
+    <p>Sort-based one-liner (shorter, but O(n log n)):</p>
+    <pre class="language-js"><code class="language-js">const isAnagramSorted = (a, b) =&gt; [...a].sort().join("") === [...b].sort().join("");
+console.log(isAnagramSorted("listen", "silent")); // true</code></pre>
+    <h3>303.4 Edge cases and follow-ups</h3>
+    <ul>
+      <li>Clarify normalisation: case-insensitive? Ignore spaces and punctuation? For phrases, lowercase and strip non-letters first.</li>
+      <li><code>for...of</code> iterates by code point, so emoji work; for accented text, call <code>.normalize("NFC")</code> on both strings first.</li>
+      <li>For lowercase a-z only, a fixed <code>Array(26)</code> of counts is faster than a <code>Map</code>.</li>
+    </ul>
+    <h3>Summary Table</h3>
+    <table>
+      <thead>
+        <tr><th>Approach</th><th>Time</th><th>Space</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Frequency Map</td><td>O(n)</td><td>O(k) distinct chars</td></tr>
+        <tr><td>Sort both</td><td>O(n log n)</td><td>O(n)</td></tr>
+      </tbody>
+    </table>
+    <blockquote>
+      💡 <strong>Interview tip:</strong> Lead with the frequency map and mention the sort one-liner as the simpler-but-slower alternative. Then ask about case and whitespace; it is the standard follow-up.
+    </blockquote>
+    <hr />
+
+    <h2 id="q-304">304. How do you find the first non-repeating character in a string?</h2>
+    <h3>304.1 Problem</h3>
+    <p>Find the first character that appears exactly once in a string.</p>
+    <pre class="language-none"><code class="language-none">Input:  "swiss"
+Output: "w"</code></pre>
+    <h3>304.2 Approach</h3>
+    <ul>
+      <li>Pass 1: build a frequency <code>Map</code> of every character.</li>
+      <li>Pass 2: walk the string again in original order and return the first character whose count is 1.</li>
+      <li>The second pass must follow the string (or the Map's insertion order), not a sorted order, or 'first' loses its meaning.</li>
+    </ul>
+    <h3>304.3 Solution</h3>
+    <pre class="language-js"><code class="language-js">const firstNonRepeating = (str) =&gt; {
+  const freq = new Map();
+  for (const ch of str) freq.set(ch, (freq.get(ch) || 0) + 1);
+  for (const ch of str) {
+    if (freq.get(ch) === 1) return ch;
+  }
+  return null;
+};
+
+console.log(firstNonRepeating("swiss")); // w
+console.log(firstNonRepeating("aabb")); // null
+console.log(firstNonRepeating("leetcode")); // l
+console.log(firstNonRepeating("")); // null</code></pre>
+    <h3>304.4 Edge cases and follow-ups</h3>
+    <ul>
+      <li>A <code>Map</code> preserves insertion order, so <code>[...freq].find(([, count]) =&gt; count === 1)?.[0]</code> also works and skips the second string pass.</li>
+      <li>A common variant asks for the <strong>index</strong> instead of the character; return <code>i</code> from an indexed loop.</li>
+      <li>Remove debugging <code>console.log(map)</code> before showing the solution; it is noise in an interview.</li>
+    </ul>
+    <h3>Summary Table</h3>
+    <table>
+      <thead>
+        <tr><th>Approach</th><th>Time</th><th>Space</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Two passes with Map</td><td>O(n)</td><td>O(k) distinct chars</td></tr>
+        <tr><td><code>indexOf</code> / <code>lastIndexOf</code> per char</td><td>O(n^2)</td><td>O(1)</td></tr>
+      </tbody>
+    </table>
+    <blockquote>
+      💡 <strong>Interview tip:</strong> Say 'two passes, still O(n)' to pre-empt the 'can you do it in one pass?' question. The honest answer is that the second pass is over distinct characters in the worst case, and the total stays linear.
+    </blockquote>
+    <hr />
+
+    <h2 id="q-305">305. How do you find the element that occurs most frequently in an array?</h2>
+    <h3>305.1 Problem</h3>
+    <p>Return the element with the highest frequency.</p>
+    <pre class="language-none"><code class="language-none">Input:  [1, 3, 2, 3, 4, 3, 2]
+Output: 3</code></pre>
+    <h3>305.2 Approach</h3>
+    <ul>
+      <li>Maintain a frequency <code>Map</code>. After each increment, compare the new count with the best so far.</li>
+      <li>This finds the answer in a single pass with no second scan over the Map.</li>
+      <li>Decide tie behaviour. Here, the value that reaches the maximum count first wins.</li>
+      <li>Return <code>undefined</code> for an empty array instead of <code>0</code>, which could be confused with a real element.</li>
+    </ul>
+    <h3>305.3 Solution</h3>
+    <pre class="language-js"><code class="language-js">const mostFrequent = (arr) =&gt; {
+  const freq = new Map();
+  let best;
+  let bestCount = 0;
+  for (const num of arr) {
+    const count = (freq.get(num) || 0) + 1;
+    freq.set(num, count);
+    if (count &gt; bestCount) {
+      bestCount = count;
+      best = num;
+    }
+  }
+  return best;
+};
+
+console.log(mostFrequent([1, 3, 2, 3, 4, 3, 2])); // 3
+console.log(mostFrequent([1, 3, 2, 3, 4, 3, 2, 2, 2])); // 2
+console.log(mostFrequent([])); // undefined
+console.log(mostFrequent([5, 6])); // 5</code></pre>
+    <h3>305.4 Edge cases and follow-ups</h3>
+    <ul>
+      <li>If the interviewer wants <strong>all</strong> modes on a tie, do the counting pass first, then collect every key whose count equals the max.</li>
+      <li>Boyer-Moore voting finds an element occurring more than n/2 times in O(1) space, but it only works when such a majority element is guaranteed.</li>
+      <li>Top-k frequent elements is the usual follow-up: bucket sort by frequency (O(n)) or a heap (O(n log k)).</li>
+    </ul>
+    <h3>Summary Table</h3>
+    <table>
+      <thead>
+        <tr><th>Approach</th><th>Time</th><th>Space</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Map + running best</td><td>O(n)</td><td>O(k)</td></tr>
+        <tr><td>Sort then scan runs</td><td>O(n log n)</td><td>O(1) to O(n)</td></tr>
+        <tr><td>Boyer-Moore (majority only)</td><td>O(n)</td><td>O(1)</td></tr>
+      </tbody>
+    </table>
+    <blockquote>
+      💡 <strong>Interview tip:</strong> Ask about ties and the empty array up front. Then mention the pattern name: frequency counting with a Map is the template for anagrams, top-k, and most of the hash-map problems that follow.
+    </blockquote>
+    <hr />
+
+    <h2 id="q-306">306. How do you group anagrams together?</h2>
+    <h3>306.1 Problem</h3>
+    <p>Group the words that are anagrams of each other.</p>
+    <pre class="language-none"><code class="language-none">Input:  ["eat", "tea", "tan", "ate", "nat", "bat"]
+Output: [["eat", "tea", "ate"], ["tan", "nat"], ["bat"]]</code></pre>
+    <h3>306.2 Approach</h3>
+    <ul>
+      <li>Anagrams share the same <strong>canonical key</strong>. Sorting a word's letters gives that key: <code>eat</code>, <code>tea</code>, <code>ate</code> all become <code>aet</code>.</li>
+      <li>Use a <code>Map</code> from key to a list of words, then return the Map's values.</li>
+      <li>Faster key for lowercase a-z: a 26-slot count array joined into a string, which avoids sorting each word.</li>
+    </ul>
+    <h3>306.3 Solution</h3>
+    <p>Sorted-letters key:</p>
+    <pre class="language-js"><code class="language-js">const groupAnagrams = (words) =&gt; {
+  const groups = new Map();
+  for (const word of words) {
+    const key = [...word].sort().join("");
+    if (!groups.has(key)) groups.set(key, []);
+    groups.get(key).push(word);
+  }
+  return [...groups.values()];
+};
+
+console.log(groupAnagrams(["eat", "tea", "tan", "ate", "nat", "bat"])); // [["eat","tea","ate"],["tan","nat"],["bat"]]</code></pre>
+    <p>Count-array key (lowercase a-z only):</p>
+    <pre class="language-js"><code class="language-js">const countKey = (word) =&gt; {
+  const counts = new Array(26).fill(0);
+  for (const ch of word) counts[ch.charCodeAt(0) - 97]++;
+  return counts.join("#"); // separator avoids ambiguity: 1,11 vs 11,1
+};
+
+const groupAnagramsByCount = (words) =&gt; {
+  const groups = new Map();
+  for (const word of words) {
+    const key = countKey(word);
+    if (!groups.has(key)) groups.set(key, []);
+    groups.get(key).push(word);
+  }
+  return [...groups.values()];
+};
+
+console.log(groupAnagramsByCount(["eat", "tea", "tan", "ate", "nat", "bat"])); // [["eat","tea","ate"],["tan","nat"],["bat"]]</code></pre>
+    <h3>306.4 Edge cases and follow-ups</h3>
+    <ul>
+      <li>Without a separator, counts like <code>1,11</code> and <code>11,1</code> would collapse to the same string <code>111</code>. Always join with a delimiter.</li>
+      <li>Output order of groups follows first appearance of each key because <code>Map</code> preserves insertion order.</li>
+      <li>Do not use an object with arbitrary string keys if words could be <code>__proto__</code>; <code>Map</code> avoids that class of bug.</li>
+    </ul>
+    <h3>Summary Table</h3>
+    <table>
+      <thead>
+        <tr><th>Key strategy</th><th>Time (n words, max length k)</th><th>Notes</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Sorted letters</td><td>O(n * k log k)</td><td>Works for any characters</td></tr>
+        <tr><td>26-count array</td><td>O(n * k)</td><td>Lowercase a-z only</td></tr>
+      </tbody>
+    </table>
+    <blockquote>
+      💡 <strong>Interview tip:</strong> The idea to say aloud is 'find a canonical form, then group by it'. It is a general trick that also solves problems like grouping strings by shift pattern or by sorted digits.
+    </blockquote>
+    <hr />
+
+    <h2 id="q-307">307. Two Sum: how do you find two numbers whose sum equals a target?</h2>
+    <h3>307.1 Problem</h3>
+    <p>Return the indices of the two numbers that add up to <code>target</code>. Each input has exactly one solution and the same element cannot be used twice.</p>
+    <pre class="language-none"><code class="language-none">Input:  [2, 7, 11, 15], target = 9
+Output: [0, 1]      (2 + 7 = 9)</code></pre>
+    <h3>307.2 Approach</h3>
+    <ul>
+      <li>Brute force checks every pair: O(n^2).</li>
+      <li>One pass with a <code>Map</code> of value to index. For each number compute <code>need = target - num</code>.</li>
+      <li>If <code>need</code> is already in the Map, you have the pair. Otherwise store the current number and continue.</li>
+      <li>Check <strong>before</strong> inserting so an element is never paired with itself.</li>
+    </ul>
+    <h3>307.3 Solution</h3>
+    <pre class="language-js"><code class="language-js">const twoSum = (nums, target) =&gt; {
+  const seen = new Map(); // value -&gt; index
+  for (let i = 0; i &lt; nums.length; i++) {
+    const need = target - nums[i];
+    if (seen.has(need)) return [seen.get(need), i];
+    seen.set(nums[i], i);
+  }
+  return [];
+};
+
+console.log(twoSum([2, 7, 11, 15], 9)); // [0,1]
+console.log(twoSum([3, 2, 4], 6)); // [1,2]
+console.log(twoSum([3, 3], 6)); // [0,1]
+console.log(twoSum([1, 2], 10)); // []</code></pre>
+    <h3>307.4 Edge cases and follow-ups</h3>
+    <ul>
+      <li><code>[3, 2, 4]</code> with target 6 is the trap: <code>3 + 3</code> would reuse the same element. Checking the Map before inserting prevents it.</li>
+      <li>If the array is <strong>sorted</strong> (or you only need values, not indices), two pointers give O(n) time and O(1) space. Sorting destroys the original indices, so it does not fit this version.</li>
+      <li>This pass-and-remember-the-complement pattern is the template for the next six problems.</li>
+    </ul>
+    <h3>Summary Table</h3>
+    <table>
+      <thead>
+        <tr><th>Approach</th><th>Time</th><th>Space</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Brute force</td><td>O(n^2)</td><td>O(1)</td></tr>
+        <tr><td>Map (one pass)</td><td>O(n)</td><td>O(n)</td></tr>
+        <tr><td>Sorted + two pointers</td><td>O(n log n)</td><td>O(1), loses indices</td></tr>
+      </tbody>
+    </table>
+    <blockquote>
+      💡 <strong>Interview tip:</strong> Walk through <code>[3, 3]</code> target 6 as your test case: it proves the duplicate-value case works and that you do not reuse an element. Then name the trade-off: Map trades O(n) memory for O(n) time.
+    </blockquote>
+    <hr />
+
+    <h2 id="q-308">308. How do you find all pairs in an array with a given sum (including duplicates)?</h2>
+    <h3>308.1 Problem</h3>
+    <p>Return every pair of elements (by position, earlier then later) whose sum equals <code>target</code>. Repeated values count as separate pairs.</p>
+    <pre class="language-none"><code class="language-none">Input:  [1, 5, 7, -1, 5], target = 6
+Output: [1, 5], [7, -1], [1, 5]</code></pre>
+    <h3>308.2 Approach</h3>
+    <ul>
+      <li>Keep a <code>Map</code> of value to <strong>how many times</strong> it has been seen.</li>
+      <li>For each <code>num</code>, <code>need = target - num</code>. Every earlier occurrence of <code>need</code> forms one pair, so push <code>[need, num]</code> that many times.</li>
+      <li>Then record <code>num</code> in the Map.</li>
+      <li>A plain <code>Set</code> is enough only when the complement cannot repeat; the count Map is correct in all cases.</li>
+    </ul>
+    <h3>308.3 Solution</h3>
+    <pre class="language-js"><code class="language-js">const findPairs = (arr, target) =&gt; {
+  const counts = new Map();
+  const pairs = [];
+  for (const num of arr) {
+    const need = target - num;
+    const times = counts.get(need) || 0;
+    for (let i = 0; i &lt; times; i++) pairs.push([need, num]);
+    counts.set(num, (counts.get(num) || 0) + 1);
+  }
+  return pairs;
+};
+
+console.log(findPairs([1, 5, 7, -1, 5], 6)); // [[1,5],[7,-1],[1,5]]
+console.log(findPairs([1, 1, 5], 6)); // [[1,5],[1,5]]
+console.log(findPairs([3, 3, 3], 6)); // [[3,3],[3,3],[3,3]]
+console.log(findPairs([1, 2], 10)); // []</code></pre>
+    <h3>308.4 Edge cases and follow-ups</h3>
+    <ul>
+      <li>A <code>Set</code> version (push when the complement is in the Set, else add) matches the sample output but undercounts <code>[1, 1, 5]</code>: it reports one <code>[1, 5]</code> instead of two.</li>
+      <li><code>[3, 3, 3]</code> with target 6 has C(3,2) = 3 pairs, which the count Map produces naturally.</li>
+      <li>Worst-case output size is O(n^2) (all equal elements), so the time bound is O(n + number of pairs).</li>
+    </ul>
+    <h3>Summary Table</h3>
+    <table>
+      <thead>
+        <tr><th>Approach</th><th>Time</th><th>Handles duplicates</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Count Map</td><td>O(n + pairs)</td><td>Yes</td></tr>
+        <tr><td>Set only</td><td>O(n)</td><td>Undercounts when the complement repeats</td></tr>
+        <tr><td>Nested loops</td><td>O(n^2)</td><td>Yes</td></tr>
+      </tbody>
+    </table>
+    <blockquote>
+      💡 <strong>Interview tip:</strong> Ask first: 'should repeated values produce repeated pairs, and are pairs unique by value or by position?' The answer decides between Set, count Map, and a deduplicated version.
+    </blockquote>
+    <hr />
+
+    <h2 id="q-309">309. How do you print all unique pairs (a, b) with a + b = target and a &lt; b?</h2>
+    <h3>309.1 Problem</h3>
+    <p>Find all pairs <code>(a, b)</code> in an array with <code>a + b === target</code> and <code>a &lt; b</code>, so <code>(3, 5)</code> and <code>(5, 3)</code> are not both reported and <code>(4, 4)</code> is excluded.</p>
+    <pre class="language-none"><code class="language-none">Input:  [0, 1, 2, 3, 4, 5, 6, 7, 8], target = 8
+Output: [0, 8], [1, 7], [2, 6], [3, 5]</code></pre>
+    <h3>309.2 Approach</h3>
+    <ul>
+      <li>Set approach: for each <code>num</code>, if <code>target - num</code> was seen, normalise the pair as <code>[min, max]</code> and add it once (dedupe with a string key).</li>
+      <li>Sorted two-pointer approach: sort a copy, move <code>left</code> up when the sum is too small and <code>right</code> down when too big, and skip repeated values after a match.</li>
+      <li>Reject <code>a === b</code> (the <code>a &lt; b</code> rule). Return the <strong>values</strong>, not indices.</li>
+    </ul>
+    <h3>309.3 Solution</h3>
+    <p>Set approach:</p>
+    <pre class="language-js"><code class="language-js">const printPairs = (arr, target) =&gt; {
+  const seen = new Set();
+  const found = new Set(); // "a,b" keys so repeated values do not repeat pairs
+  const pairs = [];
+  for (const num of arr) {
+    const need = target - num;
+    if (seen.has(need)) {
+      const [a, b] = num &lt; need ? [num, need] : [need, num];
+      if (a &lt; b &amp;&amp; !found.has(`${a},${b}`)) {
+        found.add(`${a},${b}`);
+        pairs.push([a, b]);
+      }
+    }
+    seen.add(num);
+  }
+  return pairs.sort((x, y) =&gt; x[0] - y[0]);
+};
+
+console.log(printPairs([0, 1, 2, 3, 4, 5, 6, 7, 8], 8)); // [[0,8],[1,7],[2,6],[3,5]]
+console.log(printPairs([4, 4, 4], 8)); // []
+console.log(printPairs([1, 1, 7, 7], 8)); // [[1,7]]</code></pre>
+    <p>Sorted two pointers (O(1) extra space, already ordered):</p>
+    <pre class="language-js"><code class="language-js">const printPairsSorted = (arr, target) =&gt; {
+  const sorted = [...arr].sort((x, y) =&gt; x - y);
+  const pairs = [];
+  let left = 0;
+  let right = sorted.length - 1;
+  while (left &lt; right) {
+    const a = sorted[left];
+    const b = sorted[right];
+    const sum = a + b;
+    if (sum &lt; target) left++;
+    else if (sum &gt; target) right--;
+    else {
+      if (a &lt; b) pairs.push([a, b]);
+      while (left &lt; right &amp;&amp; sorted[left] === a) left++;
+      while (left &lt; right &amp;&amp; sorted[right] === b) right--;
+    }
+  }
+  return pairs;
+};
+
+console.log(printPairsSorted([0, 1, 2, 3, 4, 5, 6, 7, 8], 8)); // [[0,8],[1,7],[2,6],[3,5]]
+console.log(printPairsSorted([4, 4, 4], 8)); // []
+console.log(printPairsSorted([1, 1, 7, 7], 8)); // [[1,7]]</code></pre>
+    <h3>309.4 Edge cases and follow-ups</h3>
+    <ul>
+      <li>Pushing array <strong>indices</strong> instead of values is a common slip when using <code>indexOf</code>; the <code>indexOf</code> approach is also O(n^2) and finds only the first match for repeated values.</li>
+      <li>Pushing <code>[num, need]</code> gives larger-then-smaller order for this input (<code>[5, 3]</code>); normalise to <code>[min, max]</code> to honour <code>a &lt; b</code>.</li>
+      <li>Without the <code>a &lt; b</code> check, <code>[4, 4]</code> would be reported once someone has two 4s, which the requirement excludes.</li>
+    </ul>
+    <h3>Summary Table</h3>
+    <table>
+      <thead>
+        <tr><th>Approach</th><th>Time</th><th>Space</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Set + normalised pair key</td><td>O(n + p log p)</td><td>O(n)</td></tr>
+        <tr><td>Sort + two pointers</td><td>O(n log n)</td><td>O(1) beyond the copy</td></tr>
+        <tr><td><code>indexOf</code> per element</td><td>O(n^2)</td><td>O(1)</td></tr>
+      </tbody>
+    </table>
+    <blockquote>
+      💡 <strong>Interview tip:</strong> Mention the requirement <code>a &lt; b</code> as a de-duplication rule and show you enforce it in code (<code>a &lt; b</code> plus normalised order). Offering both the hash and sorted solutions, with their trade-offs, is exactly the discussion this problem invites.
+    </blockquote>
+    <hr />
+
+    <h2 id="q-310">310. How do you check whether a pair with a given difference exists?</h2>
+    <h3>310.1 Problem</h3>
+    <p>Return <code>true</code> if any two elements differ by exactly <code>k</code>.</p>
+    <pre class="language-none"><code class="language-none">Input:  [5, 20, 3, 2, 50, 80], k = 78
+Output: true      (80 - 2 = 78)</code></pre>
+    <h3>310.2 Approach</h3>
+    <ul>
+      <li>For each <code>num</code>, a partner exists if <code>num - k</code> or <code>num + k</code> was already seen.</li>
+      <li>Check the Set <strong>before</strong> adding <code>num</code>, so an element does not pair with itself (matters when <code>k = 0</code>).</li>
+      <li>Use <code>Math.abs(k)</code> so a negative <code>k</code> behaves the same.</li>
+    </ul>
+    <h3>310.3 Solution</h3>
+    <pre class="language-js"><code class="language-js">const hasPairWithDifference = (arr, k) =&gt; {
+  const target = Math.abs(k);
+  const seen = new Set();
+  for (const num of arr) {
+    if (seen.has(num - target) || seen.has(num + target)) return true;
+    seen.add(num);
+  }
+  return false;
+};
+
+console.log(hasPairWithDifference([5, 20, 3, 2, 50, 80], 78)); // true
+console.log(hasPairWithDifference([90, 70, 20, 80, 50], 45)); // false
+console.log(hasPairWithDifference([1, 1], 0)); // true
+console.log(hasPairWithDifference([1], 0)); // false</code></pre>
+    <h3>310.4 Edge cases and follow-ups</h3>
+    <ul>
+      <li><code>k = 0</code> means 'any duplicate'. The check-then-add order handles it with no special case.</li>
+      <li>Sorted alternative: two pointers <code>i &lt; j</code> moving forward; if <code>arr[j] - arr[i] &lt; k</code> advance <code>j</code>, if <code>&gt;</code> advance <code>i</code>. O(n log n) time, O(1) space.</li>
+      <li>Do not search the Set for <code>num - k</code> only; the larger element can appear before or after the smaller one, so both directions are needed.</li>
+    </ul>
+    <h3>Summary Table</h3>
+    <table>
+      <thead>
+        <tr><th>Approach</th><th>Time</th><th>Space</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Set, both directions</td><td>O(n)</td><td>O(n)</td></tr>
+        <tr><td>Sort + two pointers</td><td>O(n log n)</td><td>O(1)</td></tr>
+      </tbody>
+    </table>
+    <blockquote>
+      💡 <strong>Interview tip:</strong> Relate it to Two Sum out loud: 'same complement idea, but the complement is <code>num +/- k</code>'. Interviewers like seeing you reuse a pattern instead of re-deriving.
+    </blockquote>
+    <hr />
+
+    <h2 id="q-311">311. Three Sum: how do you find all unique triplets that sum to zero?</h2>
+    <h3>311.1 Problem</h3>
+    <p>Return all unique triplets <code>[a, b, c]</code> in the array with <code>a + b + c = 0</code>. The result must not contain duplicate triplets.</p>
+    <pre class="language-none"><code class="language-none">Input:  [-1, 0, 1, 2, -1, -4]
+Output: [[-1, -1, 2], [-1, 0, 1]]</code></pre>
+    <h3>311.2 Approach</h3>
+    <ul>
+      <li>Sort the array (numeric comparator!). Fix one number <code>sorted[i]</code>, then solve Two Sum on the rest with two pointers.</li>
+      <li>If the sum is 0, record it and move both pointers; if negative, move <code>left</code> up; if positive, move <code>right</code> down.</li>
+      <li>Skip duplicate values for <code>i</code>, <code>left</code>, and <code>right</code> so triplets are unique.</li>
+      <li>Early exit: once <code>sorted[i] &gt; 0</code> no triplet can sum to zero, so stop.</li>
+    </ul>
+    <h3>311.3 Solution</h3>
+    <pre class="language-js"><code class="language-js">const threeSum = (nums) =&gt; {
+  const sorted = [...nums].sort((a, b) =&gt; a - b);
+  const result = [];
+  for (let i = 0; i &lt; sorted.length - 2; i++) {
+    if (sorted[i] &gt; 0) break;
+    if (i &gt; 0 &amp;&amp; sorted[i] === sorted[i - 1]) continue; // skip duplicate anchors
+    let left = i + 1;
+    let right = sorted.length - 1;
+    while (left &lt; right) {
+      const sum = sorted[i] + sorted[left] + sorted[right];
+      if (sum === 0) {
+        result.push([sorted[i], sorted[left], sorted[right]]);
+        left++;
+        right--;
+        while (left &lt; right &amp;&amp; sorted[left] === sorted[left - 1]) left++;
+        while (left &lt; right &amp;&amp; sorted[right] === sorted[right + 1]) right--;
+      } else if (sum &lt; 0) {
+        left++;
+      } else {
+        right--;
+      }
+    }
+  }
+  return result;
+};
+
+console.log(threeSum([-1, 0, 1, 2, -1, -4])); // [[-1,-1,2],[-1,0,1]]
+console.log(threeSum([0, 0, 0, 0])); // [[0,0,0]]
+console.log(threeSum([1, 2, -2, -1])); // []
+console.log(threeSum([])); // []</code></pre>
+    <h3>311.4 Edge cases and follow-ups</h3>
+    <ul>
+      <li><code>Array.prototype.sort()</code> without a comparator sorts <strong>lexicographically</strong> (<code>[-1, -4, 2]</code> becomes wrong). Always pass <code>(a, b) =&gt; a - b</code> for numbers.</li>
+      <li>Work on a copy (<code>[...nums]</code>) so the caller's array is not reordered.</li>
+      <li>A Set of stringified triplets also dedupes, but the sort-and-skip approach avoids the extra memory and string building.</li>
+      <li>Variants: Three Sum Closest, 4Sum (add an outer loop, O(n^3)), and 3Sum smaller.</li>
+    </ul>
+    <h3>Summary Table</h3>
+    <table>
+      <thead>
+        <tr><th>Approach</th><th>Time</th><th>Space</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Brute force (3 loops + dedupe)</td><td>O(n^3)</td><td>O(n)</td></tr>
+        <tr><td>Sort + two pointers</td><td>O(n^2)</td><td>O(1) beyond output and sort</td></tr>
+        <tr><td>Hash per anchor</td><td>O(n^2)</td><td>O(n)</td></tr>
+      </tbody>
+    </table>
+    <blockquote>
+      💡 <strong>Interview tip:</strong> Describe the reduction: 'fix one element, the rest is Two Sum on a sorted array'. Then walk the three duplicate-skip spots (anchor, left, right) explicitly; that is where most candidates lose marks.
+    </blockquote>
+    <hr />
+
+    <h2 id="q-312">312. How do you find all Pythagorean triplets in an array?</h2>
+    <h3>312.1 Problem</h3>
+    <p>Find all combinations of three numbers <code>a, b, c</code> in the array with <code>a^2 + b^2 = c^2</code>, where <code>c</code> is the largest.</p>
+    <pre class="language-none"><code class="language-none">Input:  [3, 4, 5, 6, 8, 10]
+Output: [[3, 4, 5], [6, 8, 10]]</code></pre>
+    <h3>312.2 Approach</h3>
+    <ul>
+      <li>Same shape as Three Sum: sort, fix the largest value <code>c = sorted[k]</code>, and use two pointers over the elements before it.</li>
+      <li>Compare <code>a^2 + b^2</code> with <code>c^2</code>: equal means a triplet; smaller means move <code>left</code> up; larger means move <code>right</code> down.</li>
+      <li>Iterate <code>k</code> from smallest to largest so triplets come out in ascending order of <code>c</code>, matching the expected output.</li>
+    </ul>
+    <h3>312.3 Solution</h3>
+    <pre class="language-js"><code class="language-js">const findPythagoreanTriplets = (arr) =&gt; {
+  const sorted = [...arr].sort((x, y) =&gt; x - y);
+  const result = [];
+  for (let k = 2; k &lt; sorted.length; k++) {
+    const c2 = sorted[k] * sorted[k];
+    let left = 0;
+    let right = k - 1;
+    while (left &lt; right) {
+      const sum = sorted[left] ** 2 + sorted[right] ** 2;
+      if (sum === c2) {
+        result.push([sorted[left], sorted[right], sorted[k]]);
+        left++;
+        right--;
+      } else if (sum &lt; c2) {
+        left++;
+      } else {
+        right--;
+      }
+    }
+  }
+  return result;
+};
+
+console.log(findPythagoreanTriplets([3, 4, 5, 6, 8, 10])); // [[3,4,5],[6,8,10]]
+console.log(findPythagoreanTriplets([5, 12, 13, 1])); // [[5,12,13]]
+console.log(findPythagoreanTriplets([1, 2, 3])); // []
+console.log(findPythagoreanTriplets([2, 3])); // []</code></pre>
+    <h3>312.4 Edge cases and follow-ups</h3>
+    <ul>
+      <li>Looping <code>k</code> from the end downward finds the same triplets but returns <code>[[6, 8, 10], [3, 4, 5]]</code>, the reverse of the expected order.</li>
+      <li>Assumes positive numbers. With duplicates in the input, the same triplet can appear twice; dedupe with a Set of keys if uniqueness is required.</li>
+      <li>Squares of very large numbers exceed <code>Number.MAX_SAFE_INTEGER</code> (about 9.007e15, i.e. values above roughly 9.4e7), so use <code>BigInt</code> if that matters.</li>
+    </ul>
+    <h3>Summary Table</h3>
+    <table>
+      <thead>
+        <tr><th>Approach</th><th>Time</th><th>Space</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Three loops</td><td>O(n^3)</td><td>O(1)</td></tr>
+        <tr><td>Sort + two pointers per c</td><td>O(n^2)</td><td>O(1) beyond the copy</td></tr>
+        <tr><td>Set of squares + pair loop</td><td>O(n^2)</td><td>O(n)</td></tr>
+      </tbody>
+    </table>
+    <blockquote>
+      💡 <strong>Interview tip:</strong> Say 'this is Three Sum with squares instead of raw values'. Recognising the pattern and then adapting the comparison (<code>a^2 + b^2</code> vs <code>c^2</code>) beats deriving a new algorithm.
+    </blockquote>
+    <hr />
+
+    <h2 id="q-313">313. How do you move all zeros to the end of an array in place?</h2>
+    <h3>313.1 Problem</h3>
+    <p>Move all <code>0</code>s to the end while keeping the relative order of the non-zero elements.</p>
+    <pre class="language-none"><code class="language-none">Input:  [0, 1, 0, 3, 12]
+Output: [1, 3, 12, 0, 0]</code></pre>
+    <h3>313.2 Approach</h3>
+    <ul>
+      <li>Keep a <code>write</code> pointer to the next slot for a non-zero value.</li>
+      <li>Scan with <code>i</code>. On a non-zero, swap <code>arr[write]</code> and <code>arr[i]</code>, then advance <code>write</code>.</li>
+      <li>Zeros end up behind <code>write</code>, and the order of non-zeros is preserved (stable).</li>
+    </ul>
+    <h3>313.3 Solution</h3>
+    <pre class="language-js"><code class="language-js">const moveZeroes = (arr) =&gt; {
+  let write = 0;
+  for (let i = 0; i &lt; arr.length; i++) {
+    if (arr[i] !== 0) {
+      [arr[write], arr[i]] = [arr[i], arr[write]];
+      write++;
+    }
+  }
+  return arr;
+};
+
+console.log(moveZeroes([0, 1, 0, 3, 12])); // [1,3,12,0,0]
+console.log(moveZeroes([0, 0, 1])); // [1,0,0]
+console.log(moveZeroes([1, 2, 3])); // [1,2,3]
+console.log(moveZeroes([])); // []</code></pre>
+    <h3>313.4 Edge cases and follow-ups</h3>
+    <ul>
+      <li>When <code>write === i</code> the swap is a harmless self-swap. To minimise writes, overwrite instead: copy non-zeros forward, then fill the tail with zeros.</li>
+      <li>The function mutates its input. For a non-mutating version, build a new array: <code>[...arr.filter((x) =&gt; x !== 0), ...arr.filter((x) =&gt; x === 0)]</code> (avoid <code>filter(Boolean)</code>, which also removes <code>NaN</code>, empty strings, and <code>false</code>).</li>
+      <li>Same write-pointer technique solves 'remove element', 'remove duplicates from sorted array', and 'partition by predicate'.</li>
+    </ul>
+    <h3>Summary Table</h3>
+    <table>
+      <thead>
+        <tr><th>Approach</th><th>Time</th><th>Space</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Write pointer + swap</td><td>O(n)</td><td>O(1)</td></tr>
+        <tr><td>filter + pad with zeros</td><td>O(n)</td><td>O(n)</td></tr>
+      </tbody>
+    </table>
+    <blockquote>
+      💡 <strong>Interview tip:</strong> Name the technique: 'two pointers, one reads and one writes'. Then point out it is in place, stable, and a single pass; those are the three properties the interviewer is checking.
+    </blockquote>
+    <hr />
+
+    <h2 id="q-314">314. How do you rotate an array to the right by k positions?</h2>
+    <h3>314.1 Problem</h3>
+    <p>Rotate the array to the right by <code>k</code> positions.</p>
+    <pre class="language-none"><code class="language-none">Input:  [1, 2, 3, 4, 5], k = 2
+Output: [4, 5, 1, 2, 3]</code></pre>
+    <h3>314.2 Approach</h3>
+    <ul>
+      <li>Normalise <code>k</code>: <code>k % n</code> (and handle negatives) so large <code>k</code> does no extra work.</li>
+      <li>Simple version: slice the last <code>k</code> elements and put them in front. O(n) time, O(n) space.</li>
+      <li>In-place version (O(1) space): reverse the whole array, then reverse the first <code>k</code> and the remaining <code>n - k</code> elements.</li>
+    </ul>
+    <h3>314.3 Solution</h3>
+    <p>Slice version (returns a new array):</p>
+    <pre class="language-js"><code class="language-js">const rotateRight = (arr, k) =&gt; {
+  const n = arr.length;
+  if (n === 0) return [];
+  const shift = ((k % n) + n) % n; // handles k &gt; n and negative k
+  return [...arr.slice(n - shift), ...arr.slice(0, n - shift)];
+};
+
+console.log(rotateRight([1, 2, 3, 4, 5], 2)); // [4,5,1,2,3]
+console.log(rotateRight([1, 2, 3, 4, 5], 7)); // [4,5,1,2,3]
+console.log(rotateRight([1, 2, 3, 4, 5], 0)); // [1,2,3,4,5]
+console.log(rotateRight([1, 2, 3, 4, 5], -1)); // [2,3,4,5,1]
+console.log(rotateRight([], 3)); // []</code></pre>
+    <p>Three-reversal version (in place, O(1) extra space):</p>
+    <pre class="language-js"><code class="language-js">const reverse = (arr, l, r) =&gt; {
+  while (l &lt; r) {
+    [arr[l], arr[r]] = [arr[r], arr[l]];
+    l++;
+    r--;
+  }
+};
+
+const rotateInPlace = (arr, k) =&gt; {
+  const n = arr.length;
+  if (n === 0) return arr;
+  const shift = ((k % n) + n) % n;
+  reverse(arr, 0, n - 1);
+  reverse(arr, 0, shift - 1);
+  reverse(arr, shift, n - 1);
+  return arr;
+};
+
+console.log(rotateInPlace([1, 2, 3, 4, 5], 2)); // [4,5,1,2,3]
+console.log(rotateInPlace([1, 2, 3, 4, 5], 5)); // [1,2,3,4,5]</code></pre>
+    <h3>314.4 Edge cases and follow-ups</h3>
+    <ul>
+      <li>The <code>unshift(pop())</code> loop is O(n * k): <code>unshift</code> shifts every element each time. It also mutates the input and does needless work when <code>k</code> is large (rotating by <code>n</code> is a no-op).</li>
+      <li>Trace the reversal trick on <code>[1,2,3,4,5]</code>, k = 2: reverse all gives <code>[5,4,3,2,1]</code>; reverse first 2 gives <code>[4,5,3,2,1]</code>; reverse the rest gives <code>[4,5,1,2,3]</code>.</li>
+      <li>Left rotation by k is the same as right rotation by <code>n - k</code>.</li>
+    </ul>
+    <h3>Summary Table</h3>
+    <table>
+      <thead>
+        <tr><th>Approach</th><th>Time</th><th>Space</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><code>pop</code> + <code>unshift</code> loop</td><td>O(n * k)</td><td>O(1)</td></tr>
+        <tr><td>Slice and concat</td><td>O(n)</td><td>O(n)</td></tr>
+        <tr><td>Three reversals</td><td>O(n)</td><td>O(1)</td></tr>
+      </tbody>
+    </table>
+    <blockquote>
+      💡 <strong>Interview tip:</strong> Always start with <code>k % n</code>. Then offer the slice solution for clarity and the three-reversal trick when the interviewer asks for O(1) space; being able to explain why reversal works is the real test.
+    </blockquote>
+    <hr />
+
+    <h2 id="q-315">315. How do you merge two sorted arrays?</h2>
+    <h3>315.1 Problem</h3>
+    <p>Merge two sorted arrays into one sorted array.</p>
+    <pre class="language-none"><code class="language-none">Input:  [1, 3, 5], [2, 4, 6]
+Output: [1, 2, 3, 4, 5, 6]</code></pre>
+    <h3>315.2 Approach</h3>
+    <ul>
+      <li>Two pointers, one per array. Push the smaller current element and advance that pointer.</li>
+      <li>When one array runs out, append the remainder of the other.</li>
+      <li>Use <code>&lt;=</code> when comparing so ties take from the left array first (stable merge).</li>
+      <li>This is exactly the merge step of merge sort.</li>
+    </ul>
+    <h3>315.3 Solution</h3>
+    <pre class="language-js"><code class="language-js">const mergeSorted = (a, b) =&gt; {
+  const result = [];
+  let i = 0;
+  let j = 0;
+  while (i &lt; a.length &amp;&amp; j &lt; b.length) {
+    if (a[i] &lt;= b[j]) result.push(a[i++]);
+    else result.push(b[j++]);
+  }
+  while (i &lt; a.length) result.push(a[i++]);
+  while (j &lt; b.length) result.push(b[j++]);
+  return result;
+};
+
+console.log(mergeSorted([1, 3, 5], [2, 4, 6])); // [1,2,3,4,5,6]
+console.log(mergeSorted([1, 2], [2, 3])); // [1,2,2,3]
+console.log(mergeSorted([], [1, 2])); // [1,2]
+console.log(mergeSorted([1], [])); // [1]</code></pre>
+    <h3>315.4 Edge cases and follow-ups</h3>
+    <ul>
+      <li>Collecting results in a <code>Set</code> silently <strong>drops duplicates</strong> (<code>[1, 2]</code> + <code>[2, 3]</code> becomes <code>[1, 2, 3]</code>). Use an array unless uniqueness is explicitly required, in which case dedupe as a separate, deliberate step.</li>
+      <li><code>[...a, ...b].sort((x, y) =&gt; x - y)</code> is shorter but O(n log n) and ignores the fact that the inputs are already sorted.</li>
+      <li>Follow-up (LeetCode 88): merge into <code>a</code> in place when it has spare capacity at the end. Fill from the back with three pointers so nothing is overwritten.</li>
+    </ul>
+    <h3>Summary Table</h3>
+    <table>
+      <thead>
+        <tr><th>Approach</th><th>Time</th><th>Space</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Two pointers</td><td>O(m + n)</td><td>O(m + n)</td></tr>
+        <tr><td>Concat + sort</td><td>O((m + n) log(m + n))</td><td>O(m + n)</td></tr>
+        <tr><td>In-place from the back</td><td>O(m + n)</td><td>O(1)</td></tr>
+      </tbody>
+    </table>
+    <blockquote>
+      💡 <strong>Interview tip:</strong> Say 'this is the merge step of merge sort' and note that <code>&lt;=</code> keeps it stable. The common mistakes to avoid are forgetting the leftover loops and using a Set that removes duplicates.
+    </blockquote>
+    <hr />
+
+    <h2 id="q-316">316. How do you rearrange a sorted array as max, min, 2nd max, 2nd min, ...?</h2>
+    <h3>316.1 Problem</h3>
+    <p>Rearrange a sorted array in the order: largest, smallest, second largest, second smallest, and so on.</p>
+    <pre class="language-none"><code class="language-none">Input:  [1, 2, 3, 4, 5]
+Output: [5, 1, 4, 2, 3]</code></pre>
+    <h3>316.2 Approach</h3>
+    <ul>
+      <li>Two pointers: <code>right</code> at the largest, <code>left</code> at the smallest.</li>
+      <li>Push <code>sorted[right]</code> then <code>sorted[left]</code> and move both inward.</li>
+      <li>When the pointers meet (odd length), push the middle element once.</li>
+    </ul>
+    <h3>316.3 Solution</h3>
+    <pre class="language-js"><code class="language-js">const maxMinRearrange = (sorted) =&gt; {
+  const result = [];
+  let left = 0;
+  let right = sorted.length - 1;
+  while (left &lt;= right) {
+    if (left === right) result.push(sorted[left]);
+    else result.push(sorted[right], sorted[left]);
+    left++;
+    right--;
+  }
+  return result;
+};
+
+console.log(maxMinRearrange([1, 2, 3, 4, 5])); // [5,1,4,2,3]
+console.log(maxMinRearrange([1, 2, 3, 4, 5, 6])); // [6,1,5,2,4,3]
+console.log(maxMinRearrange([1])); // [1]
+console.log(maxMinRearrange([])); // []</code></pre>
+    <h3>316.4 Edge cases and follow-ups</h3>
+    <ul>
+      <li>The input must already be sorted ascending. If it is not, sort a copy first: <code>[...arr].sort((a, b) =&gt; a - b)</code>.</li>
+      <li>The <code>left === right</code> branch only runs for odd lengths and is the easy case to forget.</li>
+      <li>In-place variant for interviews that demand O(1) space: encode two values in one slot with <code>value + (other % M) * M</code> where <code>M &gt; max</code>, then decode. Mention it only if asked.</li>
+    </ul>
+    <h3>Summary Table</h3>
+    <table>
+      <thead>
+        <tr><th>Approach</th><th>Time</th><th>Space</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Two pointers into a new array</td><td>O(n)</td><td>O(n)</td></tr>
+        <tr><td>Encode-two-values in place</td><td>O(n)</td><td>O(1)</td></tr>
+      </tbody>
+    </table>
+    <blockquote>
+      💡 <strong>Interview tip:</strong> Verify with both an odd and an even length input; the middle-element branch is the only subtle part, and a quick dry run shows the interviewer you test edge cases.
+    </blockquote>
+    <hr />
+
+    <h2 id="q-317">317. How do you find the index of a target in a sorted array, or where it should be inserted?</h2>
+    <h3>317.1 Problem</h3>
+    <p>In a sorted array, return the index of <code>target</code> if found. Otherwise return the index where it should be inserted to keep the array sorted.</p>
+    <pre class="language-none"><code class="language-none">Input 1: [1, 3, 5, 6], target = 5 -&gt; 2
+Input 2: [1, 3, 5, 6], target = 2 -&gt; 1
+Input 3: [1, 3, 5, 6], target = 7 -&gt; 4</code></pre>
+    <h3>317.2 Approach</h3>
+    <ul>
+      <li>Sorted input signals <strong>binary search</strong>: O(log n) instead of a linear scan.</li>
+      <li>Standard search with <code>left</code>, <code>right</code>, <code>mid</code>. When the loop ends without a match, <code>left</code> is exactly the insertion index.</li>
+      <li>Compute <code>mid</code> as <code>left + Math.floor((right - left) / 2)</code> to avoid overflow in fixed-width languages (a good habit even in JS).</li>
+    </ul>
+    <h3>317.3 Solution</h3>
+    <p>Binary search:</p>
+    <pre class="language-js"><code class="language-js">const searchInsert = (nums, target) =&gt; {
+  let left = 0;
+  let right = nums.length - 1;
+  while (left &lt;= right) {
+    const mid = left + Math.floor((right - left) / 2);
+    if (nums[mid] === target) return mid;
+    if (nums[mid] &lt; target) left = mid + 1;
+    else right = mid - 1;
+  }
+  return left; // first index whose value is greater than target
+};
+
+console.log(searchInsert([1, 3, 5, 6], 5)); // 2
+console.log(searchInsert([1, 3, 5, 6], 2)); // 1
+console.log(searchInsert([1, 3, 5, 6], 7)); // 4
+console.log(searchInsert([1, 3, 5, 6], 0)); // 0
+console.log(searchInsert([], 3)); // 0</code></pre>
+    <p>Lower-bound variant (leftmost index when there are duplicates):</p>
+    <pre class="language-js"><code class="language-js">const lowerBound = (nums, target) =&gt; {
+  let left = 0;
+  let right = nums.length;
+  while (left &lt; right) {
+    const mid = left + Math.floor((right - left) / 2);
+    if (nums[mid] &lt; target) left = mid + 1;
+    else right = mid;
+  }
+  return left;
+};
+
+console.log(lowerBound([1, 3, 3, 3, 5], 3)); // 1
+console.log(lowerBound([1, 3, 5, 6], 7)); // 4</code></pre>
+    <h3>317.4 Edge cases and follow-ups</h3>
+    <ul>
+      <li>Linear version: return the first <code>i</code> where <code>arr[i] &gt;= target</code>, else <code>arr.length</code>. Correct, but O(n); the condition <code>arr[i] === target || target &lt; arr[i]</code> is just <code>arr[i] &gt;= target</code>.</li>
+      <li>Why <code>left</code> at the end? The invariant is that everything left of <code>left</code> is <code>&lt; target</code> and everything right of <code>right</code> is <code>&gt; target</code>; when they cross, <code>left</code> sits at the boundary.</li>
+      <li>With duplicates, the first version returns any matching index; use the lower-bound version when the leftmost is required.</li>
+    </ul>
+    <h3>Summary Table</h3>
+    <table>
+      <thead>
+        <tr><th>Approach</th><th>Time</th><th>Space</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Linear scan</td><td>O(n)</td><td>O(1)</td></tr>
+        <tr><td>Binary search</td><td>O(log n)</td><td>O(1)</td></tr>
+      </tbody>
+    </table>
+    <blockquote>
+      💡 <strong>Interview tip:</strong> Explain the loop invariant in one sentence, then say why returning <code>left</code> is correct. That explanation is what separates memorised binary search from understood binary search.
+    </blockquote>
+    <hr />
+
+    <h2 id="q-318">318. How do you transform an array using each element's neighbours?</h2>
+    <h3>318.1 Problem</h3>
+    <p>For every element, add its immediate previous and next elements (when they exist), then divide the sum by the current element. Return the new array.</p>
+    <pre class="language-none"><code class="language-none">Input:  [1, 2, 3, 4, 5, 6]
+Output: [3, 3, 3, 3, 3, 1.8333333333333333]
+        (first: (1 + 2) / 1 = 3; last: (5 + 6) / 6)</code></pre>
+    <h3>318.2 Approach</h3>
+    <ul>
+      <li>For index <code>i</code>, use <code>arr[i - 1]</code> if <code>i &gt; 0</code> and <code>arr[i + 1]</code> if <code>i &lt; arr.length - 1</code>; treat a missing neighbour as 0.</li>
+      <li><code>map</code> gives the index, so the whole transformation is one expression.</li>
+      <li>Decide what happens when <code>arr[i] === 0</code>: dividing by zero gives <code>Infinity</code> or <code>NaN</code>.</li>
+    </ul>
+    <h3>318.3 Solution</h3>
+    <pre class="language-js"><code class="language-js">const transformArray = (arr) =&gt;
+  arr.map((curr, i) =&gt; {
+    const prev = i &gt; 0 ? arr[i - 1] : 0;
+    const next = i &lt; arr.length - 1 ? arr[i + 1] : 0;
+    return (prev + curr + next) / curr;
+  });
+
+console.log(transformArray([1, 2, 3, 4, 5, 6])); // [3,3,3,3,3,1.8333333333333333]
+console.log(transformArray([5])); // [1]
+console.log(transformArray([])); // []</code></pre>
+    <h3>318.4 Edge cases and follow-ups</h3>
+    <ul>
+      <li>Do not read <code>arr[-1]</code> or <code>arr[arr.length]</code> for boundaries: they are <code>undefined</code> and make the sum <code>NaN</code>. Guard with the index checks.</li>
+      <li>Zero elements: either return <code>null</code> for that slot, or ask the interviewer. Silent <code>Infinity</code> or <code>NaN</code> values usually surprise callers.</li>
+      <li>This is the fixed-width window (size 3, centred) version of the next problem.</li>
+    </ul>
+    <h3>Summary Table</h3>
+    <table>
+      <thead>
+        <tr><th>Approach</th><th>Time</th><th>Space</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><code>map</code> with boundary checks</td><td>O(n)</td><td>O(n) for the result</td></tr>
+      </tbody>
+    </table>
+    <blockquote>
+      💡 <strong>Interview tip:</strong> Call out the boundary behaviour ('missing neighbour counts as 0') and the divide-by-zero decision before you code. It is a simple problem, so thoroughness on edges is what is being graded.
+    </blockquote>
+    <hr />
+
+    <h2 id="q-319">319. How do you compute a sliding-window sum divided by the current element?</h2>
+    <h3>319.1 Problem</h3>
+    <p>For every element, take the current element and the two previous ones, add the three, and divide by the current element. If two previous elements do not exist, return <code>null</code>.</p>
+    <pre class="language-none"><code class="language-none">Input:  [1, 2, 3, 4, 5, 6, 7, 8, 9, 10], window = 3
+Output: [null, null, 2, 2.25, 2.4, 2.5, 2.5714285714285716, 2.625, 2.6666666666666665, 2.7]</code></pre>
+    <h3>319.2 Approach</h3>
+    <ul>
+      <li>Maintain a running <code>sum</code> of the current window instead of re-adding three numbers each time.</li>
+      <li>At index <code>i</code>: add <code>arr[i]</code>; if <code>i &gt;= size</code>, subtract <code>arr[i - size]</code> (the element that just left the window).</li>
+      <li>For the first <code>size - 1</code> indices the window is not full, so push <code>null</code>.</li>
+      <li>Generalising to any <code>size</code> costs nothing, and this is O(n) instead of O(n * size).</li>
+    </ul>
+    <h3>319.3 Solution</h3>
+    <pre class="language-js"><code class="language-js">const windowRatio = (arr, size) =&gt; {
+  const result = [];
+  let sum = 0;
+  for (let i = 0; i &lt; arr.length; i++) {
+    sum += arr[i];
+    if (i &gt;= size) sum -= arr[i - size]; // slide: drop the element leaving the window
+    result.push(i &lt; size - 1 ? null : sum / arr[i]);
+  }
+  return result;
+};
+
+console.log(windowRatio([1, 2, 3, 4, 5, 6, 7, 8, 9, 10], 3)); // [null,null,2,2.25,2.4,2.5,2.5714285714285716,2.625,2.6666666666666665,2.7]
+console.log(windowRatio([1, 2, 3], 1)); // [1,1,1]
+console.log(windowRatio([4, 2], 3)); // [null,null]</code></pre>
+    <h3>319.4 Edge cases and follow-ups</h3>
+    <ul>
+      <li>Trace i = 3: sum before is 6 (1+2+3), add 4 gives 10, subtract <code>arr[0] = 1</code> gives 9 = 2+3+4. Walking one step like this is the best proof the slide is right.</li>
+      <li>Subtracting after pushing (as in a loop that does <code>sum -= arr[start++]</code> at the end) is equivalent; the version above keeps the window sum correct at the moment it is used.</li>
+      <li>Floating-point sums of non-integers can drift over long arrays; for exactness, recompute or use integer math where possible.</li>
+    </ul>
+    <h3>Summary Table</h3>
+    <table>
+      <thead>
+        <tr><th>Approach</th><th>Time</th><th>Space</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Recompute each window</td><td>O(n * size)</td><td>O(1)</td></tr>
+        <tr><td>Running sum (sliding window)</td><td>O(n)</td><td>O(1) beyond the result</td></tr>
+      </tbody>
+    </table>
+    <blockquote>
+      💡 <strong>Interview tip:</strong> Introduce the sliding-window idea as 'add the new element, remove the one that left'. This single pattern also powers moving averages, max sum of size k, and many string problems.
+    </blockquote>
+    <hr />
+
+    <h2 id="q-320">320. How do you find the longest substring without repeating characters?</h2>
+    <h3>320.1 Problem</h3>
+    <p>Return the length of the longest substring that contains no repeated characters (and the substring itself).</p>
+    <pre class="language-none"><code class="language-none">Input:  "abcabcbb"
+Output: 3      (substring "abc")</code></pre>
+    <h3>320.2 Approach</h3>
+    <ul>
+      <li>Variable-size sliding window with two pointers, <code>left</code> and <code>right</code>.</li>
+      <li>Expand <code>right</code>. If <code>str[right]</code> is already in the window, shrink from the left until it is not.</li>
+      <li>After each step, the window is duplicate-free; record it if it is the longest so far.</li>
+      <li>A <code>Set</code> tracks the window's characters. An optimised version stores each character's last index in a <code>Map</code> so <code>left</code> jumps directly instead of stepping.</li>
+    </ul>
+    <h3>320.3 Solution</h3>
+    <p>Set + shrink loop (the standard interview answer):</p>
+    <pre class="language-js"><code class="language-js">const longestSubstring = (str) =&gt; {
+  const seen = new Set();
+  let left = 0;
+  let best = { maxLength: 0, value: "" };
+  for (let right = 0; right &lt; str.length; right++) {
+    while (seen.has(str[right])) seen.delete(str[left++]);
+    seen.add(str[right]);
+    if (seen.size &gt; best.maxLength) {
+      best = { maxLength: seen.size, value: str.slice(left, right + 1) };
+    }
+  }
+  return best;
+};
+
+console.log(longestSubstring("abcabcbb")); // {maxLength: 3, value: "abc"}
+console.log(longestSubstring("bbbbb")); // {maxLength: 1, value: "b"}
+console.log(longestSubstring("pwwkew")); // {maxLength: 3, value: "wke"}
+console.log(longestSubstring("")); // {maxLength: 0, value: ""}
+console.log(longestSubstring("abcdef")); // {maxLength: 6, value: "abcdef"}
+console.log(longestSubstring("abba")); // {maxLength: 2, value: "ab"}
+console.log(longestSubstring("dvdf")); // {maxLength: 3, value: "vdf"}</code></pre>
+    <p>Last-index Map (left jumps forward):</p>
+    <pre class="language-js"><code class="language-js">const longestSubstringJump = (str) =&gt; {
+  const lastIndex = new Map();
+  let start = 0;
+  let best = { maxLength: 0, value: "" };
+  for (let end = 0; end &lt; str.length; end++) {
+    const ch = str[end];
+    if (lastIndex.has(ch) &amp;&amp; lastIndex.get(ch) &gt;= start) {
+      start = lastIndex.get(ch) + 1; // jump past the previous copy
+    }
+    lastIndex.set(ch, end);
+    if (end - start + 1 &gt; best.maxLength) {
+      best = { maxLength: end - start + 1, value: str.slice(start, end + 1) };
+    }
+  }
+  return best;
+};
+
+console.log(longestSubstringJump("abba")); // {maxLength: 2, value: "ab"}
+console.log(longestSubstringJump("dvdf")); // {maxLength: 3, value: "vdf"}
+console.log(longestSubstringJump("pwwkew")); // {maxLength: 3, value: "wke"}</code></pre>
+    <h3>320.4 Edge cases and follow-ups</h3>
+    <ul>
+      <li>The <code>lastIndex.get(ch) &gt;= start</code> guard is essential: in <code>"abba"</code>, the final <code>a</code> was last seen at index 0, which is already outside the window, so <code>start</code> must not move backwards.</li>
+      <li>Substring (contiguous) is not the same as subsequence. <code>"pwwkew"</code> gives 3 via <code>"wke"</code>; <code>"pwke"</code> is a subsequence and does not count.</li>
+      <li>Each character enters and leaves the Set at most once, so the shrink loop is amortised O(1) per step; the algorithm is O(n), not O(n^2).</li>
+    </ul>
+    <h3>Summary Table</h3>
+    <table>
+      <thead>
+        <tr><th>Approach</th><th>Time</th><th>Space</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Check every substring</td><td>O(n^3) or O(n^2)</td><td>O(k)</td></tr>
+        <tr><td>Set + shrinking window</td><td>O(n)</td><td>O(k) distinct chars</td></tr>
+        <tr><td>Last-index Map</td><td>O(n)</td><td>O(k)</td></tr>
+      </tbody>
+    </table>
+    <blockquote>
+      💡 <strong>Interview tip:</strong> Test <code>"abba"</code> and <code>"dvdf"</code> aloud; they break most naive versions. Also explain why the nested loop is still O(n): each pointer only moves forward, so total pointer moves are at most 2n.
+    </blockquote>
+    <hr />
+
+    <h2 id="q-321">321. How do you find the maximum subarray sum (Kadane's algorithm)?</h2>
+    <h3>321.1 Problem</h3>
+    <p>Find the contiguous subarray with the largest sum and return that sum.</p>
+    <pre class="language-none"><code class="language-none">Input:  [-2, 1, -3, 4, -1, 2, 1, -5, 4]
+Output: 6      (subarray [4, -1, 2, 1])</code></pre>
+    <h3>321.2 Approach</h3>
+    <ul>
+      <li>At each index decide: extend the best subarray ending at the previous index, or start fresh at the current element.</li>
+      <li><code>current = max(nums[i], current + nums[i])</code>. Starting fresh wins exactly when the running sum has turned negative.</li>
+      <li>Track the global best: <code>best = max(best, current)</code>.</li>
+      <li>Initialise both from <code>nums[0]</code>, not 0, so all-negative arrays return the least negative element.</li>
+    </ul>
+    <h3>321.3 Solution</h3>
+    <pre class="language-js"><code class="language-js">const maxSubArray = (nums) =&gt; {
+  let current = nums[0];
+  let best = nums[0];
+  for (let i = 1; i &lt; nums.length; i++) {
+    current = Math.max(nums[i], current + nums[i]);
+    best = Math.max(best, current);
+  }
+  return best;
+};
+
+console.log(maxSubArray([-2, 1, -3, 4, -1, 2, 1, -5, 4])); // 6
+console.log(maxSubArray([1])); // 1
+console.log(maxSubArray([-3, -1, -2])); // -1
+console.log(maxSubArray([5, 4, -1, 7, 8])); // 23</code></pre>
+    <p>Follow-up: return the subarray itself.</p>
+    <pre class="language-js"><code class="language-js">const maxSubArrayRange = (nums) =&gt; {
+  let current = nums[0];
+  let best = nums[0];
+  let start = 0;
+  let bestStart = 0;
+  let bestEnd = 0;
+  for (let i = 1; i &lt; nums.length; i++) {
+    if (nums[i] &gt; current + nums[i]) {
+      current = nums[i];
+      start = i; // starting fresh
+    } else {
+      current += nums[i];
+    }
+    if (current &gt; best) {
+      best = current;
+      bestStart = start;
+      bestEnd = i;
+    }
+  }
+  return { sum: best, subarray: nums.slice(bestStart, bestEnd + 1) };
+};
+
+console.log(maxSubArrayRange([-2, 1, -3, 4, -1, 2, 1, -5, 4])); // {sum: 6, subarray: [4,-1,2,1]}</code></pre>
+    <h3>321.4 Edge cases and follow-ups</h3>
+    <ul>
+      <li>Initialising with <code>0</code> instead of <code>nums[0]</code> returns 0 for an all-negative array, which is wrong (the answer is the largest single element).</li>
+      <li>An empty array returns <code>undefined</code> here; add a guard if the spec requires a specific value.</li>
+      <li>This is a tiny dynamic-programming problem: <code>dp[i] = max(nums[i], dp[i-1] + nums[i])</code>, compressed to one variable because only <code>dp[i-1]</code> is needed.</li>
+    </ul>
+    <h3>Summary Table</h3>
+    <table>
+      <thead>
+        <tr><th>Approach</th><th>Time</th><th>Space</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>All subarrays</td><td>O(n^2) with prefix sums, O(n^3) naive</td><td>O(1)</td></tr>
+        <tr><td>Kadane's</td><td>O(n)</td><td>O(1)</td></tr>
+        <tr><td>Divide and conquer</td><td>O(n log n)</td><td>O(log n)</td></tr>
+      </tbody>
+    </table>
+    <blockquote>
+      💡 <strong>Interview tip:</strong> Explain the decision rule in one sentence: 'if the sum so far is negative, it can only hurt, so start over at the current element'. Then run the all-negative case to show you handled initialisation.
+    </blockquote>
+    <hr />
+
+    <h2 id="q-322">322. How do you check whether one string can become another by left rotations?</h2>
+    <h3>322.1 Problem</h3>
+    <p>Return <code>true</code> if string <code>s</code> can become <code>goal</code> by repeatedly moving the first character to the end.</p>
+    <pre class="language-none"><code class="language-none">Input:  s = "abcde", goal = "cdeab" -&gt; true
+Input:  s = "abcde", goal = "abced" -&gt; false
+Shifts: abcde -&gt; bcdea -&gt; cdeab (match)</code></pre>
+    <h3>322.2 Approach</h3>
+    <ul>
+      <li>Every rotation of <code>s</code> is a substring of <code>s + s</code>. For <code>abcde</code>, <code>abcdeabcde</code> contains <code>bcdea</code>, <code>cdeab</code>, <code>deabc</code>, and <code>eabcd</code>.</li>
+      <li>So: lengths must match, and <code>(s + s).includes(goal)</code>.</li>
+      <li>The length check is required, otherwise a longer string such as <code>abcdeabcde</code> (or an empty <code>goal</code>) would also be reported as a match.</li>
+    </ul>
+    <h3>322.3 Solution</h3>
+    <p>Doubled-string trick:</p>
+    <pre class="language-js"><code class="language-js">const isRotation = (s, goal) =&gt; s.length === goal.length &amp;&amp; (s + s).includes(goal);
+
+console.log(isRotation("abcde", "cdeab")); // true
+console.log(isRotation("abcde", "abced")); // false
+console.log(isRotation("abc", "abcabc")); // false
+console.log(isRotation("", "")); // true
+console.log(isRotation("a", "b")); // false</code></pre>
+    <p>Brute force (try every rotation):</p>
+    <pre class="language-js"><code class="language-js">const isRotationBrute = (s, goal) =&gt; {
+  if (s.length !== goal.length) return false;
+  if (s.length === 0) return true;
+  for (let i = 0; i &lt; s.length; i++) {
+    if (s.slice(i) + s.slice(0, i) === goal) return true;
+  }
+  return false;
+};
+
+console.log(isRotationBrute("abcde", "cdeab")); // true
+console.log(isRotationBrute("abcde", "abced")); // false</code></pre>
+    <h3>322.4 Edge cases and follow-ups</h3>
+    <ul>
+      <li>Shifting an array of characters (<code>shift</code> then <code>push</code>, <code>join</code>, compare) is O(n^2) because each rotation rebuilds a string; slicing is cleaner but still O(n^2) overall.</li>
+      <li>Right rotations are covered too: a right rotation by k is a left rotation by <code>n - k</code>, and the doubled-string check does not care about direction.</li>
+      <li>Related problems: check if a string is a rotation of a palindrome, or find the minimum rotation.</li>
+    </ul>
+    <h3>Summary Table</h3>
+    <table>
+      <thead>
+        <tr><th>Approach</th><th>Time</th><th>Space</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Try every rotation</td><td>O(n^2)</td><td>O(n)</td></tr>
+        <tr><td><code>(s + s).includes(goal)</code></td><td>O(n) with a linear-time search</td><td>O(n)</td></tr>
+      </tbody>
+    </table>
+    <blockquote>
+      💡 <strong>Interview tip:</strong> Lead with the doubled-string observation and prove it in one line: any rotation is a window of length n inside <code>s + s</code>. Do not forget the equal-length condition.
+    </blockquote>
+    <hr />
+
+    <h2 id="q-323">323. How do you check whether brackets are balanced (Valid Parentheses)?</h2>
+    <h3>323.1 Problem</h3>
+    <p>Check that every bracket in the string is closed by the right type, in the right order.</p>
+    <pre class="language-none"><code class="language-none">Input:  "({[]})" -&gt; true
+Input:  "([)]"   -&gt; false</code></pre>
+    <h3>323.2 Approach</h3>
+    <ul>
+      <li>Use a <strong>stack</strong>. Push every opening bracket.</li>
+      <li>On a closing bracket, pop the stack. The popped value must be the matching opener, otherwise return <code>false</code>.</li>
+      <li>At the end the stack must be empty; leftovers are unclosed brackets.</li>
+      <li>A lookup table from closer to opener keeps the code short and extensible.</li>
+    </ul>
+    <h3>323.3 Solution</h3>
+    <pre class="language-js"><code class="language-js">const isValidParentheses = (str) =&gt; {
+  const pairs = new Map([[")", "("], ["]", "["], ["}", "{"]]);
+  const stack = [];
+  for (const ch of str) {
+    if (ch === "(" || ch === "[" || ch === "{") {
+      stack.push(ch);
+    } else if (pairs.has(ch)) {
+      if (stack.pop() !== pairs.get(ch)) return false;
+    }
+    // any other character is ignored
+  }
+  return stack.length === 0;
+};
+
+console.log(isValidParentheses("({[]})")); // true
+console.log(isValidParentheses("([)]")); // false
+console.log(isValidParentheses("(")); // false
+console.log(isValidParentheses(")")); // false
+console.log(isValidParentheses("")); // true
+console.log(isValidParentheses("a(b)c")); // true</code></pre>
+    <h3>323.4 Edge cases and follow-ups</h3>
+    <ul>
+      <li>If the <code>else</code> branch treats <strong>every</strong> non-opener as a closer, a letter in the input pops the stack: <code>"(a)"</code> would return <code>false</code>. Check <code>pairs.has(ch)</code> explicitly (or reject unknown characters if the spec says so).</li>
+      <li>Popping from an empty stack returns <code>undefined</code>, which never equals a valid opener, so <code>")"</code> correctly fails.</li>
+      <li>Quick optimisation: an odd-length string can never be balanced, so return <code>false</code> immediately.</li>
+      <li>Follow-ups: minimum insertions to balance, longest valid parentheses, generate all valid combinations of n pairs.</li>
+    </ul>
+    <h3>Summary Table</h3>
+    <table>
+      <thead>
+        <tr><th>Approach</th><th>Time</th><th>Space</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Stack</td><td>O(n)</td><td>O(n)</td></tr>
+        <tr><td>Repeated <code>replace("()", "")</code></td><td>O(n^2)</td><td>O(n)</td></tr>
+      </tbody>
+    </table>
+    <blockquote>
+      💡 <strong>Interview tip:</strong> Say why a stack fits: the most recent unmatched opener must be closed first (last in, first out). Then test <code>"([)]"</code>, <code>"("</code> and <code>")"</code> aloud; they cover wrong order, unclosed, and extra closer.
+    </blockquote>
+    <hr />
+
+    <h2 id="q-324">324. How do you flatten a nested array?</h2>
+    <h3>324.1 Problem</h3>
+    <p>Flatten an array of arbitrary nesting depth into a single-level array.</p>
+    <pre class="language-none"><code class="language-none">Input:  [1, [2, [3, 4, [5, 6]], 7], 8]
+Output: [1, 2, 3, 4, 5, 6, 7, 8]</code></pre>
+    <h3>324.2 Approach</h3>
+    <ul>
+      <li>Mention the built-in first: <code>arr.flat(Infinity)</code>. Then show you can implement it.</li>
+      <li>Recursive: iterate items; recurse into arrays, push everything else. Pass one shared <code>result</code> array instead of concatenating a new one at every level.</li>
+      <li>Iterative: use an explicit stack so very deep nesting cannot overflow the call stack.</li>
+    </ul>
+    <h3>324.3 Solution</h3>
+    <p>Recursive with a single accumulator:</p>
+    <pre class="language-js"><code class="language-js">const flatten = (arr, result = []) =&gt; {
+  for (const item of arr) {
+    if (Array.isArray(item)) flatten(item, result);
+    else result.push(item);
+  }
+  return result;
+};
+
+const nested = [1, [2, [3, 4, [5, 6]], 7], 8];
+console.log(flatten(nested)); // [1,2,3,4,5,6,7,8]
+console.log(nested.flat(Infinity)); // [1,2,3,4,5,6,7,8]</code></pre>
+    <p>Iterative with a stack (no recursion limit):</p>
+    <pre class="language-js"><code class="language-js">const flattenIterative = (arr) =&gt; {
+  const stack = [...arr];
+  const result = [];
+  while (stack.length &gt; 0) {
+    const item = stack.pop();
+    if (Array.isArray(item)) stack.push(...item);
+    else result.push(item);
+  }
+  return result.reverse(); // popping from the end reversed the order
+};
+
+console.log(flattenIterative([1, [2, [3, 4, [5, 6]], 7], 8])); // [1,2,3,4,5,6,7,8]</code></pre>
+    <p>Depth-limited flatten (like <code>flat(depth)</code>):</p>
+    <pre class="language-js"><code class="language-js">const flattenDepth = (arr, depth = 1) =&gt;
+  depth &gt; 0
+    ? arr.reduce((acc, item) =&gt; acc.concat(Array.isArray(item) ? flattenDepth(item, depth - 1) : item), [])
+    : arr.slice();
+
+console.log(flattenDepth([1, [2, [3, 4, [5, 6]], 7], 8], 1)); // [1,2,[3,4,[5,6]],7,8]</code></pre>
+    <h3>324.4 Edge cases and follow-ups</h3>
+    <ul>
+      <li><code>result = result.concat(flatten(item))</code> builds a new array at every level, which copies repeatedly and is quadratic in the worst case. A shared accumulator avoids that.</li>
+      <li>A queue built with <code>shift()</code> / <code>unshift(...)</code> is O(n^2): both operations move every element. Prefer <code>pop()</code> / <code>push()</code> on a stack and reverse at the end.</li>
+      <li><code>result.push(...flatten(item))</code> can throw <code>RangeError</code> on arrays with hundreds of thousands of elements because of argument limits; the accumulator version avoids spreading large arrays.</li>
+    </ul>
+    <h3>Summary Table</h3>
+    <table>
+      <thead>
+        <tr><th>Approach</th><th>Time</th><th>Space</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Recursion + accumulator</td><td>O(n) elements visited</td><td>O(depth) call stack</td></tr>
+        <tr><td>Iterative stack</td><td>O(n)</td><td>O(n)</td></tr>
+        <tr><td><code>flat(Infinity)</code></td><td>O(n)</td><td>O(n)</td></tr>
+      </tbody>
+    </table>
+    <blockquote>
+      💡 <strong>Interview tip:</strong> Mention <code>flat(Infinity)</code> immediately, then implement it when asked. The follow-up is almost always 'now do it without recursion' or 'now limit the depth', so have both ready.
+    </blockquote>
+    <hr />
+
+    <h2 id="q-325">325. How do you implement a deep clone function?</h2>
+    <h3>325.1 Problem</h3>
+    <p>Create an independent copy of a value so that changing the copy never changes the original. Support nested objects, arrays, and dates; discuss Map, Set, RegExp, and circular references.</p>
+    <pre class="language-none"><code class="language-none">const obj = { id: 1, date: new Date(), arr: [1, 2, { id: 123 }, [3, 4, 5]], addr: { city: "chennai" } };
+const copy = deepClone(obj);
+copy.arr[3][1] = "4";   // obj.arr[3][1] must still be 4</code></pre>
+    <h3>325.2 Approach</h3>
+    <ul>
+      <li>Return primitives (and functions) as they are; only <code>typeof value === "object"</code> values need copying.</li>
+      <li>Handle special objects explicitly: <code>Date</code>, <code>RegExp</code>, <code>Map</code>, <code>Set</code>.</li>
+      <li>For arrays and plain objects, create an empty container and recursively copy each key.</li>
+      <li>Circular references: keep a <code>WeakMap</code> from original to copy, and register the new container <strong>before</strong> recursing.</li>
+    </ul>
+    <h3>325.3 Solution</h3>
+    <pre class="language-js"><code class="language-js">const deepClone = (value, seen = new WeakMap()) =&gt; {
+  if (value === null || typeof value !== "object") return value; // primitives, functions
+  if (seen.has(value)) return seen.get(value); // circular reference
+
+  if (value instanceof Date) return new Date(value.getTime());
+  if (value instanceof RegExp) return new RegExp(value.source, value.flags);
+
+  if (value instanceof Map) {
+    const copy = new Map();
+    seen.set(value, copy);
+    value.forEach((v, k) =&gt; copy.set(deepClone(k, seen), deepClone(v, seen)));
+    return copy;
+  }
+  if (value instanceof Set) {
+    const copy = new Set();
+    seen.set(value, copy);
+    value.forEach((v) =&gt; copy.add(deepClone(v, seen)));
+    return copy;
+  }
+
+  const copy = Array.isArray(value) ? [] : Object.create(Object.getPrototypeOf(value));
+  seen.set(value, copy); // register BEFORE recursing so cycles resolve
+  for (const key of Object.keys(value)) {
+    copy[key] = deepClone(value[key], seen);
+  }
+  return copy;
+};
+
+const original = {
+  id: 1,
+  date: new Date(0),
+  tags: ["a", ["b"]],
+  nested: { x: { y: 1 } },
+  set: new Set([1, { z: 2 }]),
+  map: new Map([["k", { v: 1 }]]),
+  re: /ab+c/gi,
+};
+original.self = original; // circular
+
+const copy = deepClone(original);
+console.log(copy !== original); // true
+console.log(copy.self === copy); // true
+console.log(copy.nested.x !== original.nested.x); // true
+console.log(copy.date instanceof Date &amp;&amp; copy.date !== original.date); // true
+console.log(copy.tags[1] !== original.tags[1]); // true
+console.log([...copy.set][1] !== [...original.set][1]); // true
+console.log(copy.map.get("k") !== original.map.get("k")); // true
+console.log(copy.re.flags); // gi
+copy.nested.x.y = 99;
+console.log(original.nested.x.y); // 1</code></pre>
+    <h3>325.4 Edge cases and follow-ups</h3>
+    <ul>
+      <li><code>JSON.parse(JSON.stringify(x))</code> turns Dates into strings, drops <code>undefined</code>, functions, and symbols, breaks Map and Set, and throws on circular references. See Q59 for the shallow vs deep copy overview.</li>
+      <li><code>structuredClone(x)</code> is built in (modern browsers, Node 17+) and handles Date, Map, Set, RegExp, and cycles, but it throws on functions and does not preserve prototypes or class instances.</li>
+      <li>Cloning <code>Object.create(Object.getPrototypeOf(value))</code> keeps class prototypes; symbol keys, getters/setters, and non-enumerable properties are not copied by this version.</li>
+      <li>Without the <code>seen</code> map a circular structure recurses until <code>RangeError: Maximum call stack size exceeded</code>.</li>
+    </ul>
+    <h3>Summary Table</h3>
+    <table>
+      <thead>
+        <tr><th>Approach</th><th>Dates</th><th>Map/Set</th><th>Cycles</th><th>Functions</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><code>JSON.parse(JSON.stringify())</code></td><td>string</td><td>lost</td><td>throws</td><td>dropped</td></tr>
+        <tr><td><code>structuredClone</code></td><td>yes</td><td>yes</td><td>yes</td><td>throws</td></tr>
+        <tr><td>Custom recursive (above)</td><td>yes</td><td>yes</td><td>yes</td><td>shared reference</td></tr>
+      </tbody>
+    </table>
+    <blockquote>
+      💡 <strong>Interview tip:</strong> Build it up in layers: primitives, arrays and objects, Date, then say 'and for circular references I would add a WeakMap'. Showing the layered answer, then naming <code>structuredClone</code> as the production choice, is the ideal arc.
+    </blockquote>
+    <hr />
+
+    <h2 id="q-326">326. How do you implement a deepEqual function?</h2>
+    <h3>326.1 Problem</h3>
+    <p>Compare two values structurally: nested objects, arrays, and dates are equal when their contents are equal, regardless of key order.</p>
+    <pre class="language-none"><code class="language-none">deepEqual({ a: 1, b: [1, 2, { c: 3 }] }, { b: [1, 2, { c: 3 }], a: 1 }) -&gt; true
+deepEqual({ a: 1, b: [1, 2, { c: 3 }] }, { a: 1, b: [1, 2, { c: 4 }] }) -&gt; false</code></pre>
+    <h3>326.2 Approach</h3>
+    <ul>
+      <li>Same reference or same primitive (<code>===</code>) means equal. Treat <code>NaN</code> as equal to <code>NaN</code>.</li>
+      <li>If either side is not an object (or is <code>null</code>), they are not equal.</li>
+      <li>Compare prototypes first. That one check separates arrays from objects and a <code>Date</code> from a plain <code>{}</code>.</li>
+      <li>Dates compare by <code>getTime()</code>. Otherwise compare key counts, then recursively compare each key (with an own-property check on the other side).</li>
+    </ul>
+    <h3>326.3 Solution</h3>
+    <pre class="language-js"><code class="language-js">const deepEqual = (a, b) =&gt; {
+  if (a === b) return true;
+  if (Number.isNaN(a) &amp;&amp; Number.isNaN(b)) return true; // NaN !== NaN
+  if (typeof a !== "object" || typeof b !== "object" || a === null || b === null) return false;
+
+  if (Object.getPrototypeOf(a) !== Object.getPrototypeOf(b)) return false; // Date vs {}, [] vs {}
+  if (a instanceof Date) return a.getTime() === b.getTime();
+  if (a instanceof RegExp) return String(a) === String(b);
+
+  const keysA = Object.keys(a);
+  const keysB = Object.keys(b);
+  if (keysA.length !== keysB.length) return false;
+
+  return keysA.every(
+    (key) =&gt; Object.prototype.hasOwnProperty.call(b, key) &amp;&amp; deepEqual(a[key], b[key])
+  );
+};
+
+console.log(deepEqual({ a: 1, b: [1, 2, { c: 3 }] }, { b: [1, 2, { c: 3 }], a: 1 })); // true
+console.log(deepEqual({ a: 1, b: [1, 2, { c: 3 }] }, { a: 1, b: [1, 2, { c: 4 }] })); // false
+console.log(deepEqual({ d: new Date(0) }, { d: new Date(0) })); // true
+console.log(deepEqual({ d: new Date(0) }, { d: new Date(1000) })); // false
+console.log(deepEqual({ d: {} }, { d: new Date() })); // false
+console.log(deepEqual([1, 2], { 0: 1, 1: 2 })); // false
+console.log(deepEqual(NaN, NaN)); // true
+console.log(deepEqual(null, {})); // false
+console.log(deepEqual({ a: undefined }, { b: undefined })); // false
+console.log(deepEqual([], {})); // false</code></pre>
+    <h3>326.4 Edge cases and follow-ups</h3>
+    <ul>
+      <li>Key order must not matter, but sorting both key lists is unnecessary work. Checking <code>hasOwnProperty</code> on the other object plus equal key counts is enough and avoids the sort.</li>
+      <li>The own-property check matters for <code>{ a: undefined }</code> vs <code>{ b: undefined }</code>: both have one key and <code>a.a === b.a</code> is <code>undefined === undefined</code>, so without it they would look equal.</li>
+      <li>A <code>Date</code> and a plain <code>{}</code> are <strong>not</strong> equal even though neither has enumerable own keys: the prototype check catches it, so <code>deepEqual({ d: {} }, { d: new Date() })</code> is <code>false</code>.</li>
+      <li>Not handled: <code>Map</code>, <code>Set</code>, typed arrays, symbol keys, and circular references (use a <code>WeakMap</code> of visited pairs). Say so before the interviewer asks.</li>
+    </ul>
+    <h3>Summary Table</h3>
+    <table>
+      <thead>
+        <tr><th>Case</th><th>Result</th><th>Why</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><code>[]</code> vs <code>{}</code></td><td>false</td><td>Different prototypes</td></tr>
+        <tr><td><code>NaN</code> vs <code>NaN</code></td><td>true</td><td>Special-cased</td></tr>
+        <tr><td>Same keys, different order</td><td>true</td><td>Order is ignored</td></tr>
+        <tr><td>Dates with the same time</td><td>true</td><td>Compared by <code>getTime()</code></td></tr>
+      </tbody>
+    </table>
+    <blockquote>
+      💡 <strong>Interview tip:</strong> Use <code>deepEqual</code> as your list of edge cases: NaN, null, arrays vs objects, Dates, key order, undefined-valued keys. Naming what you do not support (Map, Set, cycles) is better than pretending the function is complete.
+    </blockquote>
+    <hr />
+
+    <h2 id="q-327">327. How do you implement deepFreeze (and what does Object.freeze not do)?</h2>
+    <h3>327.1 Problem</h3>
+    <p>Make an object and everything nested inside it immutable.</p>
+    <pre class="language-none"><code class="language-none">const user = { id: 1, name: { first: "Thiru", last: "S" }, tags: ["a", "b"] };
+deepFreeze(user);
+user.name.first = "X";   // must not change (throws in strict mode)</code></pre>
+    <h3>327.2 Approach</h3>
+    <ul>
+      <li><code>Object.freeze</code> is <strong>shallow</strong>: it freezes the object's own properties, not the objects those properties point to.</li>
+      <li>Recursively freeze every property that is an object or function.</li>
+      <li>Freeze the object <strong>first</strong>, then recurse. That way a circular reference sees an already-frozen object and stops.</li>
+      <li>Skip values that are already frozen.</li>
+    </ul>
+    <h3>327.3 Solution</h3>
+    <pre class="language-js"><code class="language-js">"use strict";
+
+const deepFreeze = (obj) =&gt; {
+  Object.freeze(obj); // freeze first so cycles terminate
+  Reflect.ownKeys(obj).forEach((key) =&gt; {
+    const value = obj[key];
+    if (value !== null &amp;&amp; (typeof value === "object" || typeof value === "function") &amp;&amp; !Object.isFrozen(value)) {
+      deepFreeze(value);
+    }
+  });
+  return obj;
+};
+
+const user = { id: 1, name: { first: "Thiru", last: "S" }, tags: ["a", "b"] };
+deepFreeze(user);
+
+try {
+  user.name.first = "X";
+} catch (err) {
+  console.log(err.constructor.name); // TypeError
+}
+console.log(Object.isFrozen(user.name)); // true
+console.log(Object.isFrozen(user.tags)); // true
+console.log(user.name.first); // Thiru
+
+try {
+  user.tags.push("c");
+} catch (err) {
+  console.log(err.constructor.name); // TypeError
+}</code></pre>
+    <h3>327.4 Edge cases and follow-ups</h3>
+    <ul>
+      <li>Outside strict mode, writing to a frozen object <strong>fails silently</strong>: <code>frozen.id = "12"</code> does nothing and prints no error, which looks like a bug. Add <code>"use strict"</code> (or run inside a module or class) to see the <code>TypeError</code>.</li>
+      <li>Use <code>forEach</code>, not <code>map</code>, when you only want side effects; <code>map</code> allocates an array that is thrown away.</li>
+      <li><code>Reflect.ownKeys</code> includes symbol keys and non-enumerable properties, which <code>Object.keys</code> would skip. Accessor properties run their getter on <code>obj[key]</code>, so read descriptors if getters have side effects.</li>
+      <li>Freezing does not make <code>Map</code> and <code>Set</code> immutable (their entries live in internal slots), and <code>Object.freeze</code> throws on non-empty typed arrays. <code>const</code> only prevents reassigning the binding, not mutating the value. See Q54 for <code>freeze</code> vs <code>seal</code>.</li>
+    </ul>
+    <h3>Summary Table</h3>
+    <table>
+      <thead>
+        <tr><th>Tool</th><th>Prevents</th><th>Depth</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><code>const</code></td><td>Reassigning the variable</td><td>None</td></tr>
+        <tr><td><code>Object.freeze</code></td><td>Add, remove, change own properties</td><td>Shallow</td></tr>
+        <tr><td><code>deepFreeze</code> (above)</td><td>Same, on all nested objects</td><td>Deep</td></tr>
+      </tbody>
+    </table>
+    <blockquote>
+      💡 <strong>Interview tip:</strong> Start with 'freeze is shallow' and show the nested mutation that still works. Then explain the freeze-first ordering for circular references and the strict-mode silent-failure behaviour; those are the details that signal real experience.
+    </blockquote>
     <hr />
 
     <script>
